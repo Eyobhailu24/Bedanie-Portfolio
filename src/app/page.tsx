@@ -75,7 +75,7 @@ export default function Home() {
             <p className="hero-description">
               I explore the patterns that connect our world. Bringing
               statistical rigor and machine learning to questions that
-              matter&mdash;in science, the environment, and people&apos;s lives.
+              matter in science, the environment, and people&apos;s lives.
             </p>
             <div className="hero-actions">
               <Button asChild className="primary-button">
