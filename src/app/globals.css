@@ -3796,7 +3796,7 @@ h1 em {
   flex-shrink: 0;
   white-space: nowrap;
 }
-/* A transparent portrait with a restrained halo and fine outline. */
+/* A transparent portrait against soft, borderless ambient light. */
 .hero-portrait-scene {
   position: relative;
   isolation: isolate;
@@ -3805,81 +3805,33 @@ h1 em {
   height: clamp(480px, 44vw, 610px);
   margin: 0 auto;
 }
-.portrait-landscape {
+.portrait-backdrop {
   position: absolute;
-  inset: 11% 7% 14%;
+  inset: 15% 2% 10%;
   pointer-events: none;
-  mask-image: linear-gradient(to bottom, #000 70%, transparent);
-}
-.portrait-halo {
-  position: absolute;
-  inset: 0;
-  border-radius: 48% 48% 42% 42%;
-  border: 1px solid color-mix(in srgb, var(--accent) 13%, transparent);
-  background: radial-gradient(ellipse at 50% 42%, color-mix(in srgb, var(--accent) 10%, transparent), transparent 72%);
-}
-.dark .portrait-halo {
-  border-color: color-mix(in srgb, var(--accent) 10%, transparent);
-  background: radial-gradient(ellipse at 50% 42%, color-mix(in srgb, var(--accent) 7%, transparent), transparent 72%);
-}
-.portrait-kicker {
-  position: absolute;
-  z-index: 3;
-  top: 4%;
-  left: 9%;
-  display: flex;
-  align-items: center;
-  gap: 11px;
-  color: var(--muted);
-  font-family: var(--font-code);
-  font-size: var(--type-caption);
-  letter-spacing: 1.3px;
+  background:
+    radial-gradient(ellipse at 35% 40%, color-mix(in srgb, var(--accent) 11%, transparent), transparent 65%),
+    radial-gradient(ellipse at 70% 65%, color-mix(in srgb, var(--muted) 7%, transparent), transparent 60%);
+  filter: blur(28px);
 }
 .portrait-image-wrap {
   position: absolute;
   z-index: 2;
-  width: 88%;
-  max-width: 490px;
+  width: 120%;
+  max-width: 660px;
   left: 50%;
   bottom: 8%;
   transform: translateX(-50%);
-  mask-image: linear-gradient(to bottom, #000 65%, #000 75%, transparent 100%);
+  /* Keep the shirt opaque until the lower edge, avoiding a pale fog band. */
+  mask-image: linear-gradient(to bottom, #000 90%, #000 94%, rgb(0 0 0 / 85%) 97%, transparent 100%);
 }
 .hero-portrait-image {
   display: block;
   width: 100%;
   height: auto;
-  filter: drop-shadow(0 16px 24px #071a3520);
+  filter: brightness(.93);
+  mask-image: linear-gradient(to right, transparent, #000 12.5%, #000 87.5%, transparent);
 }
-.portrait-caption {
-  position: absolute;
-  z-index: 3;
-  bottom: 1%;
-  left: 9%;
-  display: flex;
-  gap: 16px;
-  align-items: stretch;
-}
-.portrait-caption-line {
-  width: 2px;
-  background: linear-gradient(var(--accent), transparent);
-}
-.portrait-caption > div > span {
-  display: block;
-  color: var(--muted);
-  font-size: var(--type-caption);
-  font-family: var(--font-code);
-  letter-spacing: 1.6px;
-  margin-bottom: 9px;
-}
-.portrait-caption p {
-  font-family: var(--font-display);
-  font-size: clamp(20px, 1.9vw, 27px);
-  font-weight: 500;
-  letter-spacing: -.7px;
-  line-height: 1.4;
-}
-.portrait-caption em { color: var(--accent); font-style: normal; }
 .process-step > .process-step-dot {
   width: 8px;
   height: 8px;
@@ -3902,16 +3854,11 @@ h1 em {
 }
 @media (max-width: 1100px) and (min-width: 701px) {
   .hero-portrait-scene { height: 500px; }
-  .portrait-image-wrap { bottom: 17%; width: 96%; }
-  .portrait-kicker { left: 3%; font-size: 11px; letter-spacing: .7px; }
-  .portrait-caption { left: 3%; bottom: 4%; }
+  .portrait-image-wrap { bottom: 17%; width: 128%; }
 }
 @media (max-width: 700px) {
   .hero-portrait-scene { height: clamp(390px, 108vw, 550px); max-width: 480px; }
-  .portrait-image-wrap { bottom: 12%; width: 91%; }
-  .portrait-caption { left: 7%; bottom: 1%; }
-  .portrait-caption p { font-size: 23px; }
-  .portrait-kicker { top: 2%; left: 6%; font-size: 11px; }
+  .portrait-image-wrap { bottom: 12%; width: 122%; }
   .process-step > .process-step-dot { display: none; }
 }
 @media (prefers-reduced-motion: no-preference) {

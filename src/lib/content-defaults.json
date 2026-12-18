@@ -694,11 +694,7 @@
     "Light and dark appearance": "Light and dark appearance",
     "CONTEXT": "CONTEXT",
     "APPROACH": "APPROACH",
-    "CONTRIBUTION": "CONTRIBUTION",
-    "CURIOSITY, MADE HUMAN.": "CURIOSITY, MADE HUMAN.",
-    "A LIFE IN RESEARCH": "A LIFE IN RESEARCH",
-    "Grounded in curiosity.": "Grounded in curiosity.",
-    "Guided by evidence.": "Guided by evidence."
+    "CONTRIBUTION": "CONTRIBUTION"
   },
   "copyGroups": {
     "3": "About",
@@ -850,10 +846,6 @@
     "Light and dark appearance": "Navigation and footer",
     "CONTEXT": "Project pages",
     "APPROACH": "Project pages",
-    "CONTRIBUTION": "Project pages",
-    "CURIOSITY, MADE HUMAN.": "Introduction",
-    "A LIFE IN RESEARCH": "Introduction",
-    "Grounded in curiosity.": "Introduction",
-    "Guided by evidence.": "Introduction"
+    "CONTRIBUTION": "Project pages"
   }
 }

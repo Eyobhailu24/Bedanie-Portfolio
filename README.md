@@ -87,11 +87,11 @@ Screenshots and traces are stored in ignored `artifacts/` and `test-results/` fo
 
 ## Portrait asset
 
-The hero uses public/images/bedanie-portrait-slate.png, a transparent PNG derived from public/images/bedanie-portrait.png and the supplied public/images/front.jpg. Both earlier assets are preserved. Next.js serves responsive optimized versions; a restrained CSS halo and fine outline adapt to both themes.
+The hero uses public/images/bedanie-portrait-extended.png, a transparent 4:3 portrait extended from public/images/bedanie-portrait-slate.png. Earlier portrait assets and the supplied public/images/front.jpg are preserved. The extended transparent image is displayed on its own, without an original-photo overlay. Its outer edges fade through alpha masks. A short bottom fade keeps most of the shirt opaque, and a subtle brightness reduction prevents the washed-out lower edge. Next.js serves responsive optimized versions; a soft, borderless ambient gradient adapts to both themes.
 
-The current portrait was edited with the built-in image tool in identity-preserve mode. Prompt: Change only the checked shirt to a solid muted slate-blue collared shirt (approximately #38546b) with natural matte cotton texture, folds, buttons, and the same fit. Gently reduce exposure and highlights by about 10 percent. Preserve the exact identity, facial features, expression, hair, beard, pose, shoulder crop, square composition, natural skin tones, and photographic realism. Preserve true alpha transparency with natural hair edges. Add no background, props, jacket, tie, outline, glow, or shadow.
+The current portrait was created with the built-in image tool in identity-preserve/outpainting mode. Prompt: Use case: identity-preserve, photographic outpainting. Extend the transparent slate-blue-shirt portrait horizontally to 4:3, adding approximately one sixth of the original width on each side. Keep the original square centered at the same scale, preserving the face, hair, beard, neck, existing shirt, expression, pose, proportions, colors, and dimmed exposure. Generate the missing continuation of both natural rounded shoulders and upper arms in the matching shirt, with realistic anatomy, seams, folds, and lighting. Keep both shoulders inside the canvas with transparent margin. Preserve genuine alpha, including fine hair edges. Keep the original center crisp and opaque; CSS will fade the newly added edges. Add no background, text, props, tie, jacket, glow, shadow, or outline.
 
-Hero captions are editable in Admin > Page wording > Hero. The portrait's alt text follows the editable profile name.
+The portrait has no text overlays or captions. Its alt text follows the editable profile name.
 
 ## Content notes
 
