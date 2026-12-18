@@ -27,9 +27,8 @@ test("project filters, timeline, research tabs, and contact controls work", asyn
   const journey = page.locator("#experience");
   await journey.getByRole("button", { name: "Teaching", exact: true }).click();
   await expect(
-    journey.getByRole("button", { name: /Ambo & Jimma/ }),
+    journey.getByRole("heading", { name: /Ambo & Jimma/ }),
   ).toBeVisible();
-  await journey.getByRole("button", { name: /Ambo & Jimma/ }).click();
   await expect(
     journey.getByText(/Served as Department Chair for six years/),
   ).toBeVisible();
@@ -67,7 +66,7 @@ test("all six detail routes and the missing-page response render", async ({
     await expect(page.locator(".project-narrative")).toContainText(
       "CONTRIBUTION",
     );
-    await expect(page.locator(".project-cover img")).toBeVisible();
+    await expect(page.locator(".project-detail-banner")).toBeVisible();
     await expect(page.locator(".next-project")).toHaveAttribute(
       "href",
       /^\/work\//,

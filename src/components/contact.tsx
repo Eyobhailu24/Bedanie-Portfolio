@@ -1,16 +1,11 @@
-﻿"use client";
+"use client";
+import { usePortfolio, Copy } from "@/components/portfolio-provider";
 import { useState } from "react";
-import {
-  ArrowUpRight,
-  Check,
-  Copy,
-  CodeXml,
-  Link2,
-  MapPin,
-} from "lucide-react";
-import { profile } from "@/lib/content";
+import { Check, Copy as CopyIcon, CodeXml, Link2, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 export function Contact() {
+  const { content, t } = usePortfolio();
+  const profile = content.profile;
   const [copied, setCopied] = useState(false);
   const [copyError, setCopyError] = useState(false);
   async function copyEmail() {
@@ -28,26 +23,34 @@ export function Contact() {
       <div className="container">
         <div className="contact-top">
           <span className="section-label light">
-            <span>07 /</span> LET’S CONNECT
+            <span>
+              <Copy text={"07 /"} />
+            </span>{" "}
+            <Copy text={"LET’S CONNECT"} />
           </span>
           <span className="contact-location">
             <MapPin size={14} />
-            Missouri, United States
+            {profile.location}
           </span>
         </div>
         <div className="contact-main">
           <h2>
-            Good questions.
+            <Copy text={"Good questions."} />
             <br />
-            <em>Better possibilities.</em>
+            <em>
+              <Copy text={"Better possibilities."} />
+            </em>
           </h2>
           <div className="contact-aside">
             <p>
-              Have a research question, a complex dataset, or an opportunity to
-              collaborate? Let’s start a conversation.
+              <Copy
+                text={
+                  "Have a research question, a complex dataset, or an opportunity to collaborate? Let’s start a conversation."
+                }
+              />
             </p>
             <a className="contact-cta" href={"mailto:" + profile.email}>
-              Get in touch <ArrowUpRight size={24} />
+              <Copy text={"Get in touch"} />
             </a>
           </div>
         </div>
@@ -59,10 +62,12 @@ export function Contact() {
                 variant="ghost"
                 size="icon"
                 onClick={copyEmail}
-                aria-label={copied ? "Email copied" : "Copy email address"}
+                aria-label={
+                  copied ? t("Email copied") : t("Copy email address")
+                }
                 className="copy-button"
               >
-                {copied ? <Check size={17} /> : <Copy size={17} />}
+                {copied ? <Check size={17} /> : <CopyIcon size={17} />}
               </Button>
             </div>
             <a
@@ -73,26 +78,23 @@ export function Contact() {
             </a>
             <span className="copy-status" role="status">
               {copied
-                ? "Email copied to clipboard."
+                ? t("Email copied to clipboard.")
                 : copyError
-                  ? "Please select the email address to copy it."
+                  ? t("Please select the email address to copy it.")
                   : ""}
             </span>
           </div>
           <div className="contact-socials">
             <a href={profile.linkedin} target="_blank" rel="noreferrer">
               <Link2 size={17} />
-              LinkedIn
-              <ArrowUpRight size={14} />
+              <Copy text={"LinkedIn"} />
             </a>
             <a href={profile.github} target="_blank" rel="noreferrer">
               <CodeXml size={17} />
-              GitHub
-              <ArrowUpRight size={14} />
+              <Copy text={"GitHub"} />
             </a>
-            <a href="/bedanie-bulty-cv.docx" download>
-              Download CV
-              <ArrowUpRight size={14} />
+            <a href={profile.cvUrl} download>
+              <Copy text={"Download CV"} />
             </a>
           </div>
         </div>

@@ -1,0 +1,853 @@
+{
+  "profile": {
+    "name": "Bedanie G. Bulty",
+    "title": "Statistician · Data Scientist · Educator",
+    "location": "Missouri, United States",
+    "email": "bultyb@lincolnu.edu",
+    "personalEmail": "bgbulty@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/bedanie-g-bulty-ph-d-286b7b231/",
+    "github": "https://github.com/bbulty25/myrepo1",
+    "faculty": "https://www.lincolnu.edu/cooperative-extension-and-research/cooperative-research/faculty-and-staff.html",
+    "cvUrl": "/cv"
+  },
+  "expertise": [
+    {
+      "number": "01",
+      "title": "Statistics & inference",
+      "description": "Rigorous methods for asking better questions and drawing meaningful conclusions.",
+      "skills": [
+        "Bayesian estimation",
+        "Regression",
+        "Experimental design",
+        "Hypothesis testing",
+        "Sampling",
+        "Time series",
+        "Parametric & non-parametric methods"
+      ],
+      "additional": ""
+    },
+    {
+      "number": "02",
+      "title": "AI & machine learning",
+      "description": "Turning complex datasets into predictive models and actionable understanding.",
+      "skills": [
+        "Random forests",
+        "SVM",
+        "Gradient boosting",
+        "Classification",
+        "Clustering",
+        "PCA",
+        "Simulation",
+        "Big data modeling"
+      ],
+      "additional": ""
+    },
+    {
+      "number": "03",
+      "title": "Spatial & environmental analytics",
+      "description": "Understanding the relationships between people, places, and a changing environment.",
+      "skills": [
+        "Spatial statistics",
+        "Spatiotemporal models",
+        "Spatial mapping",
+        "Interpolation",
+        "Wind forecasting",
+        "Water-quality analytics"
+      ],
+      "additional": ""
+    },
+    {
+      "number": "04",
+      "title": "Programming & data systems",
+      "description": "Building dependable workflows, from data collection to reproducible analysis.",
+      "skills": [
+        "R",
+        "Python",
+        "SQL / BigQuery",
+        "SAS",
+        "Stata",
+        "SPSS",
+        "RDBMS",
+        "API pipelines",
+        "KoBoToolbox"
+      ],
+      "additional": "Additional experience with C++, JavaScript, Visual Basic, Pascal, and Fortran."
+    },
+    {
+      "number": "05",
+      "title": "Visualization & communication",
+      "description": "Making evidence accessible through thoughtful visual stories and interactive tools.",
+      "skills": [
+        "ggplot2",
+        "Matplotlib",
+        "Shiny",
+        "Power BI",
+        "Flexdashboard",
+        "R Markdown",
+        "Excel",
+        "LaTeX"
+      ],
+      "additional": ""
+    },
+    {
+      "number": "06",
+      "title": "Teaching & strategic consulting",
+      "description": "Helping students, research teams, and organizations put analytical thinking into practice.",
+      "skills": [
+        "Curriculum development",
+        "Graduate mentorship",
+        "Biostatistics",
+        "Econometrics",
+        "Feasibility analysis",
+        "Quality assurance",
+        "Strategic planning"
+      ],
+      "additional": ""
+    }
+  ],
+  "experience": [
+    {
+      "id": "lincoln",
+      "period": "JUN 2026 — PRESENT",
+      "role": "Postdoctoral Research Associate",
+      "organization": "Lincoln University",
+      "location": "Missouri, USA",
+      "category": "Research",
+      "description": "Applied AI and machine learning research, with a focus on survey data and graduate data science education.",
+      "details": [
+        "Applied random forests, support vector machines, and gradient boosting to survey datasets and response-rate trends.",
+        "Used PCA dimensionality reduction and nonresponse adjustment models in statistical analysis.",
+        "Designed graduate data science curricula, detailed lab guides, and non-code manuals for students."
+      ],
+      "current": true
+    },
+    {
+      "id": "daps",
+      "period": "2025 — 2026",
+      "role": "Research & Strategy Developer",
+      "organization": "DAPS",
+      "location": "Maryland, USA",
+      "category": "Consulting",
+      "description": "Connected research strategy, data platforms, and advanced analytics across environmental and technology initiatives.",
+      "details": [
+        "Evaluated Ethiopia’s Technology Development & Transfer infrastructure, policies, and legal frameworks, designing methodologies to assess system effectiveness.",
+        "Built an interactive platform integrating multiple water-quality data sources through API pipelines.",
+        "Analyzed trends, anomalies, and contaminant patterns in DC watersheds and delivered technical workshops for water-quality teams."
+      ],
+      "current": false
+    },
+    {
+      "id": "ovid",
+      "period": "OCT 2023 — MAY 2024",
+      "role": "Market Research & Feasibility Analyst",
+      "organization": "OVID Real Estate",
+      "location": "Ethiopia",
+      "category": "Consulting",
+      "description": "Used statistical forecasting and financial feasibility analysis to inform business strategy.",
+      "details": [
+        "Built regression, classification, and time-series models in R and SPSS for executive reporting.",
+        "Analyzed cash flows and financial metrics in Excel to evaluate business feasibility.",
+        "Developed six business proposals and capability matrices within seven months, plus a three-month supply-chain integration strategy."
+      ],
+      "current": false
+    },
+    {
+      "id": "eces",
+      "period": "AUG 2022 — MAY 2023",
+      "role": "Consultant Statistician",
+      "organization": "ECES & UNDP",
+      "location": "Ethiopia",
+      "category": "Consulting",
+      "description": "Statistical design and quality assurance for a pilot digitization and voter-registration audit.",
+      "details": [
+        "Authored project proposals and designed stratified random sampling from Voters List Books.",
+        "Planned analytical units and probability proportional to size (PPS) sampling methodologies.",
+        "Conducted exploratory analysis, association testing, Spearman correlation, and tool-validity testing."
+      ],
+      "current": false
+    },
+    {
+      "id": "consultancy",
+      "period": "SEP 2021 — MAY 2024",
+      "role": "CEO & Statistical Consultant",
+      "organization": "Independent consultancy",
+      "location": "Ethiopia",
+      "category": "Consulting",
+      "description": "Led research projects and analytical consulting, from study design to team training.",
+      "details": [
+        "Supervised research and selected analytical models appropriate to each data structure.",
+        "Managed field data collection with KoBoToolbox and performed forecasting, ANOVA, and linear/logistic regression.",
+        "Trained researchers and staff in R, Stata, SAS, SPSS, research methods, and data management."
+      ],
+      "current": false
+    },
+    {
+      "id": "ministry",
+      "period": "SEP 2017 — DEC 2020",
+      "role": "Senior Statistician",
+      "organization": "Ministry of Planning & Development",
+      "location": "Ethiopia",
+      "category": "Research",
+      "description": "Supported national planning with survey design, economic modeling, and dependable data infrastructure.",
+      "details": [
+        "Developed survey instruments, supervised data entry, and compiled and cleaned national datasets.",
+        "Conducted econometric modeling, statistical inference, and national GDP indicator analysis in Stata.",
+        "Formulated a five-year strategic plan for the statistics unit and built a centralized Planning Commission database."
+      ],
+      "current": false
+    },
+    {
+      "id": "universities",
+      "period": "SEP 2008 — JAN 2015",
+      "role": "Senior Lecturer & Department Chair",
+      "organization": "Ambo & Jimma Universities",
+      "location": "Ethiopia",
+      "category": "Teaching",
+      "description": "Built academic programs, taught quantitative disciplines, and mentored the next generation of researchers.",
+      "details": [
+        "Served as Department Chair for six years, launched an undergraduate Statistics program, established computing labs, and recruited faculty.",
+        "Taught biostatistics, econometrics, spatial statistics, regression, and statistical programming; authored core instructional materials.",
+        "Conducted spatial and public-health studies and led committees evaluating research methodology, feasibility, and grant proposals."
+      ],
+      "current": false
+    }
+  ],
+  "projects": [
+    {
+      "slug": "watershed-intelligence",
+      "number": "01",
+      "title": "A clearer picture of water quality",
+      "subtitle": "Data integration & environmental intelligence",
+      "category": "Environment",
+      "tags": ["API pipelines", "Statistical analysis", "Visualization"],
+      "organization": "DAPS · DC watershed initiatives",
+      "context": "Water-quality management depends on bringing together information from different sources. At DAPS, Bedanie worked on data integration and advanced analytics to help teams understand conditions across Washington, DC watersheds.",
+      "approach": [
+        "Built an interactive platform connecting multiple water-quality sources through API pipelines.",
+        "Applied checks for data accuracy, completeness, and consistency before analysis.",
+        "Performed statistical and computational analysis to identify trends, anomalies, and contaminant patterns.",
+        "Designed and delivered workshops on data integration, analytics, and visualization for management teams."
+      ],
+      "contribution": "Connected platform engineering, environmental analysis, and technical training in a workflow designed to make water-quality evidence more usable. His wider project work also included authoring an RFP for an AI/ML data integration platform for watershed monitoring.",
+      "summary": "Water-quality management depends on bringing together information from different sources."
+    },
+    {
+      "slug": "wind-spatiotemporal-modeling",
+      "number": "02",
+      "title": "Finding patterns in the wind",
+      "subtitle": "Spatial statistics & renewable energy",
+      "category": "Environment",
+      "tags": ["R", "Spatial statistics", "Forecasting"],
+      "organization": "Research · Ethiopia",
+      "context": "Wind varies across both geography and time. Bedanie’s research investigates those dependencies to support meteorological analysis and wind-speed forecasting in Ethiopia.",
+      "approach": [
+        "Analyzed national meteorological and wind datasets in R and RStudio.",
+        "Used spatial mapping and interpolation to investigate geographic patterns.",
+        "Applied dynamic spatiotemporal models and spatial panel autoregressive analysis.",
+        "Shared work on spatiotemporal wind-speed forecasting through conference contributions and seminars."
+      ],
+      "contribution": "Brought spatial and temporal dependencies into a unified statistical perspective, with research contributions spanning forecasting, mapping, and scientific communication.",
+      "summary": "Wind varies across both geography and time."
+    },
+    {
+      "slug": "survey-machine-learning",
+      "number": "03",
+      "title": "Learning from the missing responses",
+      "subtitle": "Machine learning & survey methodology",
+      "category": "Research",
+      "tags": ["Machine learning", "PCA", "Survey data"],
+      "organization": "Lincoln University · Missouri",
+      "context": "Survey response patterns can shape what researchers learn from a dataset. As a postdoctoral research associate, Bedanie applies statistical and machine learning methods to survey datasets and response-rate trends.",
+      "approach": [
+        "Applied random forests, support vector machines, and gradient boosting.",
+        "Used principal component analysis to explore lower-dimensional representations.",
+        "Worked with nonresponse adjustment models and response-rate trends.",
+        "Translated data science methods into graduate curricula and accessible laboratory guides."
+      ],
+      "contribution": "Combined methodological research with practical teaching, connecting predictive techniques to survey analysis and graduate-level learning.",
+      "summary": "Survey response patterns can shape what researchers learn from a dataset."
+    },
+    {
+      "slug": "electoral-sampling",
+      "number": "04",
+      "title": "Building confidence through sampling",
+      "subtitle": "Electoral auditing & statistical design",
+      "category": "Consulting",
+      "tags": ["Stratified sampling", "PPS", "Quality assurance"],
+      "organization": "ECES & UNDP · Ethiopia",
+      "context": "A pilot digitization and voter-registration audit required a statistically grounded approach to selecting records and evaluating data quality. Bedanie provided technical consulting for ECES and UNDP.",
+      "approach": [
+        "Authored proposals and implemented stratified random sampling from Voters List Books.",
+        "Designed analytical units and probability proportional to size sampling frameworks.",
+        "Conducted exploratory data analysis, association testing, and Spearman correlation.",
+        "Evaluated tool validity and prepared statistical documentation."
+      ],
+      "contribution": "Established sampling and analytical procedures that supported a structured examination of voter-registration records and the pilot digitization process.",
+      "summary": "A pilot digitization and voter-registration audit required a statistically grounded approach to selecting records and evaluating data quality."
+    },
+    {
+      "slug": "market-feasibility",
+      "number": "05",
+      "title": "Turning market signals into strategy",
+      "subtitle": "Forecasting & business feasibility",
+      "category": "Consulting",
+      "tags": ["R & SPSS", "Time series", "Financial analysis"],
+      "organization": "OVID Real Estate · Ethiopia",
+      "context": "At OVID Real Estate, Bedanie used market research, predictive modeling, and feasibility studies to help leadership evaluate business opportunities.",
+      "approach": [
+        "Fit regression, classification, and time-series models in R and SPSS.",
+        "Visualized market trends and forecast business outcomes for leadership.",
+        "Evaluated cash flows and financial metrics through Excel-based feasibility studies.",
+        "Developed six business proposals and capability matrices within seven months, alongside a three-month supply-chain integration strategy."
+      ],
+      "contribution": "Combined statistical evidence and financial analysis into concrete planning materials, business proposals, and operational recommendations.",
+      "summary": "At OVID Real Estate, Bedanie used market research, predictive modeling, and feasibility studies to help leadership evaluate business opportunities.."
+    },
+    {
+      "slug": "national-field-research",
+      "number": "06",
+      "title": "Evidence from the field",
+      "subtitle": "Survey operations & public-interest research",
+      "category": "Research",
+      "tags": ["Study design", "Field surveys", "Predictive analytics"],
+      "organization": "Project work · 2013–2025",
+      "context": "Across national and international initiatives, Bedanie has worked as a researcher, statistician, data analyst, and survey supervisor on socio-economic, institutional, and agricultural studies in Ethiopia.",
+      "approach": [
+        "Designed sampling frameworks and sample-size calculations for public and institutional projects.",
+        "Served as principal investigator or senior researcher on baseline assessment and forecasting initiatives.",
+        "Managed qualitative and quantitative surveys, key-informant interviews, and structured questionnaires.",
+        "Applied regression and predictive analysis across socio-economic and agricultural research."
+      ],
+      "contribution": "Supported the full research lifecycle, from proposal and study design through field operations, analysis, and reporting. His résumé lists project work involving ILRI, Save the Children, UNICEF, MOLSA, and PSNP, among other organizations and initiatives.",
+      "summary": "Across national and international initiatives, Bedanie has worked as a researcher, statistician, data analyst, and survey supervisor on socio-economic, institutional, and agricultural studies in Ethiopia.."
+    }
+  ],
+  "education": [
+    {
+      "degree": "Doctor of Philosophy",
+      "subject": "Statistics · Biostatistics",
+      "institution": "Addis Ababa University",
+      "dates": "2016 — 2024"
+    },
+    {
+      "degree": "Master of Science",
+      "subject": "Statistics",
+      "institution": "Addis Ababa University",
+      "dates": "2006 — 2008"
+    },
+    {
+      "degree": "Bachelor of Science",
+      "subject": "Mathematics",
+      "institution": "Addis Ababa University",
+      "dates": "1998 — 2001"
+    }
+  ],
+  "credentials": [
+    {
+      "title": "Responsible Conduct of Research",
+      "issuer": "CITI Program · Physical Science RCR",
+      "date": "October 2026"
+    },
+    {
+      "title": "Professional Development",
+      "issuer": "Lincoln University",
+      "date": "August 2026"
+    },
+    {
+      "title": "AI Fundamentals & Data Analysis",
+      "issuer": "Udacity · Coursework & certifications",
+      "date": "2024–2025"
+    },
+    {
+      "title": "Data Science & R",
+      "issuer": "HarvardX · Coursework & certifications",
+      "date": "2024–2025"
+    },
+    {
+      "title": "Python Basics & SQL",
+      "issuer": "IBM & DavidsonX · Coursework & certifications",
+      "date": "2024–2025"
+    },
+    {
+      "title": "Statistical Software & Research Methods",
+      "issuer": "Addis Ababa University · Jimma University · VLIR-IUC",
+      "date": "Professional training"
+    },
+    {
+      "title": "IT, Web Development & Research Ethics",
+      "issuer": "HTML, CSS, JavaScript, ASP.NET · A+ · CDC IRB training",
+      "date": "Additional training"
+    }
+  ],
+  "research": [
+    {
+      "type": "Published research",
+      "title": "Spatial statistics, energy & public health",
+      "description": "Research contributions spanning spatial statistics, energy modeling, health, and socio-economic studies. Publication venues listed in the résumé include Spatial Statistics, SINET: Ethiopian Journal of Science, and the American Journal of Business and Management."
+    },
+    {
+      "type": "Manuscripts under review",
+      "title": "People, land & forest farming",
+      "description": "Two manuscripts listed as under review examine landowner behavioral prediction and forest-farming adoption in Missouri."
+    },
+    {
+      "type": "Conferences & seminars",
+      "title": "Spatiotemporal wind forecasting",
+      "description": "Conference abstracts on wind-speed forecasting, alongside seminars on epidemiological analytics and statistical modeling. International seminar experience includes KU Leuven and HTW Berlin."
+    },
+    {
+      "type": "Books & learning materials",
+      "title": "Knowledge made accessible",
+      "description": "A published agricultural entomology book, plus university teaching modules in Fundamentals of Biostatistics, Introduction to Statistics, and Basic Mathematics."
+    }
+  ],
+  "navigation": [
+    {
+      "label": "About",
+      "id": "about"
+    },
+    {
+      "label": "Work",
+      "id": "work"
+    },
+    {
+      "label": "Expertise",
+      "id": "expertise"
+    },
+    {
+      "label": "Experience",
+      "id": "experience"
+    },
+    {
+      "label": "Research",
+      "id": "research"
+    }
+  ],
+  "mobileNavigation": [
+    {
+      "label": "Education",
+      "id": "education"
+    },
+    {
+      "label": "Contact",
+      "id": "contact"
+    }
+  ],
+  "models": [
+    {
+      "name": "Spatial models",
+      "label": "Mapping relationships across space.",
+      "code": "SPATIAL FIELD",
+      "formula": "f(x, y) ? insight"
+    },
+    {
+      "name": "Machine learning",
+      "label": "Finding structure in complex data.",
+      "code": "PREDICTIVE SURFACE",
+      "formula": "X ? model ? Y"
+    },
+    {
+      "name": "Statistical inference",
+      "label": "Connecting observations to understanding.",
+      "code": "PROBABILITY FIELD",
+      "formula": "data ? evidence"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Observe",
+      "label": "Start with a better question.",
+      "text": "Understand the context, collect meaningful observations, and look beyond the obvious."
+    },
+    {
+      "title": "Model",
+      "label": "Give complexity a structure.",
+      "text": "Bring statistical methods and machine learning together to explore patterns and relationships."
+    },
+    {
+      "title": "Translate",
+      "label": "Make the evidence matter.",
+      "text": "Turn analytical findings into clear explanations, practical decisions, and new questions."
+    }
+  ],
+  "sections": [
+    {
+      "id": "hero",
+      "enabled": true
+    },
+    {
+      "id": "about",
+      "enabled": true
+    },
+    {
+      "id": "method",
+      "enabled": true
+    },
+    {
+      "id": "work",
+      "enabled": true
+    },
+    {
+      "id": "expertise",
+      "enabled": true
+    },
+    {
+      "id": "experience",
+      "enabled": true
+    },
+    {
+      "id": "research",
+      "enabled": true
+    },
+    {
+      "id": "education",
+      "enabled": true
+    },
+    {
+      "id": "contact",
+      "enabled": true
+    }
+  ],
+  "extraSections": [],
+  "settings": {
+    "lightAccent": "#076da8",
+    "darkAccent": "#69ccff",
+    "textScale": 1,
+    "font": "space",
+    "defaultTheme": "system",
+    "showHeader": true,
+    "showFooter": true,
+    "siteTitle": "Bedanie G. Bulty, PhD | Research & Data Science",
+    "siteDescription": "Statistician, data scientist, researcher, and educator with 18+ years of experience. Connecting statistics, machine learning, and real-world discovery."
+  },
+  "copy": {
+    "0": "0",
+    "3": "3",
+    "6": "6",
+    "18": "18",
+    "Skip to content": "Skip to content",
+    "404 / A SMALL DETOUR": "404 / A SMALL DETOUR",
+    "Some questions": "Some questions",
+    "lead elsewhere.": "lead elsewhere.",
+    "This page couldn’t be found. There’s still plenty to explore.": "This page couldn’t be found. There’s still plenty to explore.",
+    "Return home": "Return home",
+    "All selected work": "All selected work",
+    "PROJECT": "PROJECT",
+    "/": "/",
+    ".": ".",
+    "METHODS & TOOLS": "METHODS & TOOLS",
+    "Discuss this work": "Discuss this work",
+    "01 / CONTEXT": "01 / CONTEXT",
+    "The question": "The question",
+    "behind the work.": "behind the work.",
+    "02 / APPROACH": "02 / APPROACH",
+    "From complexity": "From complexity",
+    "to understanding.": "to understanding.",
+    "03 / CONTRIBUTION": "03 / CONTRIBUTION",
+    "Bringing it": "Bringing it",
+    "all together.": "all together.",
+    "CONTINUE EXPLORING / NEXT PROJECT": "CONTINUE EXPLORING / NEXT PROJECT",
+    "07 /": "07 /",
+    "LET’S CONNECT": "LET’S CONNECT",
+    "Good questions.": "Good questions.",
+    "Better possibilities.": "Better possibilities.",
+    "Have a research question, a complex dataset, or an opportunity to collaborate? Let’s start a conversation.": "Have a research question, a complex dataset, or an opportunity to collaborate? Let’s start a conversation.",
+    "Get in touch": "Get in touch",
+    "Email copied": "Email copied",
+    "Copy email address": "Copy email address",
+    "Email copied to clipboard.": "Email copied to clipboard.",
+    "Please select the email address to copy it.": "Please select the email address to copy it.",
+    "LinkedIn": "LinkedIn",
+    "GitHub": "GitHub",
+    "Download CV": "Download CV",
+    "Curiosity. Rigor. Real-world impact.": "Curiosity. Rigor. Real-world impact.",
+    "©": "©",
+    "Back to top": "Back to top",
+    "STATISTICS / DATA SCIENCE": "STATISTICS / DATA SCIENCE",
+    "Main navigation": "Main navigation",
+    "Let's connect": "Let's connect",
+    "Open navigation": "Open navigation",
+    "Explore the portfolio": "Explore the portfolio",
+    "Research, experience, and ideas.": "Research, experience, and ideas.",
+    "Mobile navigation": "Mobile navigation",
+    "A little curiosity changes everything.": "A little curiosity changes everything.",
+    "Filter experience": "Filter experience",
+    "All experience": "All experience",
+    "CURRENT": "CURRENT",
+    "RESEARCH WITH PURPOSE": "RESEARCH WITH PURPOSE",
+    "PhD": "PhD",
+    "Turning data": "Turning data",
+    "into": "into",
+    "discovery.": "discovery.",
+    "I explore the patterns that connect our world. Bringing statistical rigor and machine learning to questions that matter in science, the environment, and people's lives.": "I explore the patterns that connect our world. Bringing statistical rigor and machine learning to questions that matter in science, the environment, and people's lives.",
+    "Explore my research": "Explore my research",
+    "Lincoln University": "Lincoln University",
+    "Postdoctoral Research Associate / Missouri, USA": "Postdoctoral Research Associate / Missouri, USA",
+    "+": "+",
+    "Years connecting": "Years connecting",
+    "data to understanding.": "data to understanding.",
+    "RESEARCH FOCUS": "RESEARCH FOCUS",
+    "Statistical inference": "Statistical inference",
+    "Spatial analytics": "Spatial analytics",
+    "AI & ML": "AI & ML",
+    "SCROLL TO EXPLORE": "SCROLL TO EXPLORE",
+    "THE PERSON BEHIND THE DATA": "THE PERSON BEHIND THE DATA",
+    "Curiosity at heart.": "Curiosity at heart.",
+    "Evidence at work.": "Evidence at work.",
+    "Rooted in Ethiopia. Based in Missouri.": "Rooted in Ethiopia. Based in Missouri.",
+    "Good analysis starts with the right questions—and a deep understanding of the people behind the numbers.": "Good analysis starts with the right questions—and a deep understanding of the people behind the numbers.",
+    "I’m Bedanie, a statistician, biostatistician, data scientist, and educator with over 18 years of experience across academia, government, and consulting. My work brings statistical rigor to complex challenges in public health, the environment, and business.": "I’m Bedanie, a statistician, biostatistician, data scientist, and educator with over 18 years of experience across academia, government, and consulting. My work brings statistical rigor to complex challenges in public health, the environment, and business.",
+    "Today, I’m a Postdoctoral Research Associate at Lincoln University in Missouri, applying AI and machine learning to research while helping graduate students develop their own analytical thinking.": "Today, I’m a Postdoctoral Research Associate at Lincoln University in Missouri, applying AI and machine learning to research while helping graduate students develop their own analytical thinking.",
+    "Follow my journey": "Follow my journey",
+    "Years of experience": "Years of experience",
+    "Years of department leadership": "Years of department leadership",
+    "Degrees. A lifelong curiosity.": "Degrees. A lifelong curiosity.",
+    "Research that connects": "Research that connects",
+    "theory to the world.": "theory to the world.",
+    "SELECTED WORK": "SELECTED WORK",
+    "Complex questions.": "Complex questions.",
+    "Considered answers.": "Considered answers.",
+    "From environmental intelligence to public-interest research, a selection of the problems I’ve helped explore.": "From environmental intelligence to public-interest research, a selection of the problems I’ve helped explore.",
+    "THE TOOLKIT": "THE TOOLKIT",
+    "Many disciplines.": "Many disciplines.",
+    "One analytical mindset.": "One analytical mindset.",
+    "Deep statistical foundations. Practical tools. The ability to bring them together for the question at hand.": "Deep statistical foundations. Practical tools. The ability to bring them together for the question at hand.",
+    "TOOLS I THINK WITH": "TOOLS I THINK WITH",
+    "R": "R",
+    "Python": "Python",
+    "SAS": "SAS",
+    "Stata": "Stata",
+    "SQL": "SQL",
+    "Power BI": "Power BI",
+    "THE JOURNEY": "THE JOURNEY",
+    "A career in": "A career in",
+    "asking what’s next.": "asking what’s next.",
+    "Across classrooms, institutions, and research teams—building knowledge and putting it to work.": "Across classrooms, institutions, and research teams—building knowledge and putting it to work.",
+    "IDEAS IN PRACTICE": "IDEAS IN PRACTICE",
+    "Knowledge grows": "Knowledge grows",
+    "when it’s shared.": "when it’s shared.",
+    "Research, teaching, and continuous learning are connected parts of the same practice.": "Research, teaching, and continuous learning are connected parts of the same practice.",
+    "A FOUNDATION FOR EXPLORATION": "A FOUNDATION FOR EXPLORATION",
+    "Always": "Always",
+    "a student.": "a student.",
+    "From mathematics to biostatistics, a foundation shaped by Addis Ababa University—and strengthened by a lifetime of learning.": "From mathematics to biostatistics, a foundation shaped by Addis Ababa University—and strengthened by a lifetime of learning.",
+    "LANGUAGES": "LANGUAGES",
+    "English": "English",
+    "·": "·",
+    "Afan Oromo": "Afan Oromo",
+    "Amharic": "Amharic",
+    "High proficiency in speaking, reading & writing": "High proficiency in speaking, reading & writing",
+    ", Ethiopia": ", Ethiopia",
+    "Filter projects": "Filter projects",
+    "All work": "All work",
+    "selected projects": "selected projects",
+    "Read project": "Read project",
+    "THE RESEARCH MINDSET": "THE RESEARCH MINDSET",
+    "Every insight": "Every insight",
+    "starts with": "starts with",
+    "a question.": "a question.",
+    "A thoughtful process.": "A thoughtful process.",
+    "From the first observation to the bigger picture.": "From the first observation to the bigger picture.",
+    "THE SHAPE OF UNDERSTANDING": "THE SHAPE OF UNDERSTANDING",
+    "/ 03": "/ 03",
+    "Conceptual visualization:": "Conceptual visualization:",
+    "ILLUSTRATIVE": "ILLUSTRATIVE",
+    "RESEARCH EXPLORER": "RESEARCH EXPLORER",
+    "FIG. 01 /": "FIG. 01 /",
+    "An illustrative three-dimensional statistical surface made of sky-blue grid lines and data points": "An illustrative three-dimensional statistical surface made of sky-blue grid lines and data points",
+    "x / observations": "x / observations",
+    "y / relationships": "y / relationships",
+    "Explore research models": "Explore research models",
+    "Pause research animation": "Pause research animation",
+    "Play research animation": "Play research animation",
+    "CONCEPTUAL VISUALIZATION": "CONCEPTUAL VISUALIZATION",
+    "Research & writing": "Research & writing",
+    "Teaching": "Teaching",
+    "Credentials": "Credentials",
+    "Spatial statistics, public health, energy, and socio-economic research.": "Spatial statistics, public health, energy, and socio-economic research.",
+    "Lincoln University faculty directory": "Lincoln University faculty directory",
+    "ACADEMIC LEADERSHIP": "ACADEMIC LEADERSHIP",
+    "Building places": "Building places",
+    "where ideas grow.": "where ideas grow.",
+    "Six years of department leadership, launching an undergraduate Statistics program, establishing computing labs, recruiting faculty, and developing core teaching materials.": "Six years of department leadership, launching an undergraduate Statistics program, establishing computing labs, recruiting faculty, and developing core teaching materials.",
+    "12+": "12+",
+    "weekly credit hours taught,": "weekly credit hours taught,",
+    "as documented in the résumé": "as documented in the résumé",
+    "Courses & mentorship": "Courses & mentorship",
+    "Biostatistics, econometrics, spatial statistics, regression, mathematics, computer science, and programming in R, SAS, Stata, and SPSS. Graduate mentorship in statistical software and analytical methods.": "Biostatistics, econometrics, spatial statistics, regression, mathematics, computer science, and programming in R, SAS, Stata, and SPSS. Graduate mentorship in statistical software and analytical methods.",
+    "Practical learning": "Practical learning",
+    "Graduate data science curricula, accessible lab guides, non-code manuals, and workshops for research staff and water-quality management teams.": "Graduate data science curricula, accessible lab guides, non-code manuals, and workshops for research staff and water-quality management teams.",
+    "International exchange": "International exchange",
+    "Visiting-scholar seminar presentations at KU Leuven, Belgium, and HTW Berlin, Germany, connecting analytical research with an international academic community.": "Visiting-scholar seminar presentations at KU Leuven, Belgium, and HTW Berlin, Germany, connecting analytical research with an international academic community.",
+    "Applied analysis & ongoing learning": "Applied analysis & ongoing learning",
+    "Exploratory work with public-health, esophageal-cancer, Titanic, infectious-disease, economic, and industry datasets in R, Python, and SQL. Coursework includes Harvard?s dslabs, Davidson?s DVDrental and AdventureWorks datasets, and Excel-based marketing analytics.": "Exploratory work with public-health, esophageal-cancer, Titanic, infectious-disease, economic, and industry datasets in R, Python, and SQL. Coursework includes Harvard's dslabs, Davidson's DVDrental and AdventureWorks datasets, and Excel-based marketing analytics.",
+    "Toggle color theme": "Toggle color theme",
+    "Switch between light and dark mode": "Switch between light and dark mode",
+    "Light and dark appearance": "Light and dark appearance"
+  },
+  "copyGroups": {
+    "0": "Research animations",
+    "3": "About",
+    "6": "About",
+    "18": "About",
+    "Skip to content": "Other pages",
+    "404 / A SMALL DETOUR": "Other pages",
+    "Some questions": "Other pages",
+    "lead elsewhere.": "Other pages",
+    "This page couldn’t be found. There’s still plenty to explore.": "Other pages",
+    "Return home": "Other pages",
+    "All selected work": "Project pages",
+    "PROJECT": "Project pages",
+    "/": "Project pages",
+    ".": "Project pages",
+    "METHODS & TOOLS": "Project pages",
+    "Discuss this work": "Project pages",
+    "01 / CONTEXT": "Project pages",
+    "The question": "Project pages",
+    "behind the work.": "Project pages",
+    "02 / APPROACH": "Project pages",
+    "From complexity": "Project pages",
+    "to understanding.": "Project pages",
+    "03 / CONTRIBUTION": "Project pages",
+    "Bringing it": "Project pages",
+    "all together.": "Project pages",
+    "CONTINUE EXPLORING / NEXT PROJECT": "Project pages",
+    "07 /": "Contact",
+    "LET’S CONNECT": "Contact",
+    "Good questions.": "Contact",
+    "Better possibilities.": "Contact",
+    "Have a research question, a complex dataset, or an opportunity to collaborate? Let’s start a conversation.": "Contact",
+    "Get in touch": "Contact",
+    "Email copied": "Contact",
+    "Copy email address": "Contact",
+    "Email copied to clipboard.": "Contact",
+    "Please select the email address to copy it.": "Contact",
+    "LinkedIn": "Contact",
+    "GitHub": "Contact",
+    "Download CV": "Contact",
+    "Curiosity. Rigor. Real-world impact.": "Navigation and footer",
+    "©": "Navigation and footer",
+    "Back to top": "Navigation and footer",
+    "STATISTICS / DATA SCIENCE": "Navigation and footer",
+    "Main navigation": "Navigation and footer",
+    "Let's connect": "Navigation and footer",
+    "Open navigation": "Navigation and footer",
+    "Explore the portfolio": "Navigation and footer",
+    "Research, experience, and ideas.": "Navigation and footer",
+    "Mobile navigation": "Navigation and footer",
+    "A little curiosity changes everything.": "Navigation and footer",
+    "Filter experience": "Experience",
+    "All experience": "Experience",
+    "CURRENT": "Experience",
+    "RESEARCH WITH PURPOSE": "Introduction",
+    "PhD": "Introduction",
+    "Turning data": "Introduction",
+    "into": "Introduction",
+    "discovery.": "Introduction",
+    "I explore the patterns that connect our world. Bringing statistical rigor and machine learning to questions that matter in science, the environment, and people's lives.": "Introduction",
+    "Explore my research": "Introduction",
+    "Lincoln University": "Introduction",
+    "Postdoctoral Research Associate / Missouri, USA": "Introduction",
+    "+": "About",
+    "Years connecting": "Introduction",
+    "data to understanding.": "Introduction",
+    "RESEARCH FOCUS": "Introduction",
+    "Statistical inference": "Introduction",
+    "Spatial analytics": "Introduction",
+    "AI & ML": "Introduction",
+    "SCROLL TO EXPLORE": "Introduction",
+    "THE PERSON BEHIND THE DATA": "About",
+    "Curiosity at heart.": "About",
+    "Evidence at work.": "About",
+    "Rooted in Ethiopia. Based in Missouri.": "About",
+    "Good analysis starts with the right questions—and a deep understanding of the people behind the numbers.": "About",
+    "I’m Bedanie, a statistician, biostatistician, data scientist, and educator with over 18 years of experience across academia, government, and consulting. My work brings statistical rigor to complex challenges in public health, the environment, and business.": "About",
+    "Today, I’m a Postdoctoral Research Associate at Lincoln University in Missouri, applying AI and machine learning to research while helping graduate students develop their own analytical thinking.": "About",
+    "Follow my journey": "About",
+    "Years of experience": "About",
+    "Years of department leadership": "About",
+    "Degrees. A lifelong curiosity.": "About",
+    "Research that connects": "About",
+    "theory to the world.": "About",
+    "SELECTED WORK": "Selected work",
+    "Complex questions.": "Selected work",
+    "Considered answers.": "Selected work",
+    "From environmental intelligence to public-interest research, a selection of the problems I’ve helped explore.": "Selected work",
+    "THE TOOLKIT": "Expertise",
+    "Many disciplines.": "Expertise",
+    "One analytical mindset.": "Expertise",
+    "Deep statistical foundations. Practical tools. The ability to bring them together for the question at hand.": "Expertise",
+    "TOOLS I THINK WITH": "Expertise",
+    "R": "Expertise",
+    "Python": "Expertise",
+    "SAS": "Expertise",
+    "Stata": "Expertise",
+    "SQL": "Expertise",
+    "Power BI": "Expertise",
+    "THE JOURNEY": "Experience",
+    "A career in": "Experience",
+    "asking what’s next.": "Experience",
+    "Across classrooms, institutions, and research teams—building knowledge and putting it to work.": "Experience",
+    "IDEAS IN PRACTICE": "Research and teaching",
+    "Knowledge grows": "Research and teaching",
+    "when it’s shared.": "Research and teaching",
+    "Research, teaching, and continuous learning are connected parts of the same practice.": "Research and teaching",
+    "A FOUNDATION FOR EXPLORATION": "Education",
+    "Always": "Education",
+    "a student.": "Education",
+    "From mathematics to biostatistics, a foundation shaped by Addis Ababa University—and strengthened by a lifetime of learning.": "Education",
+    "LANGUAGES": "Education",
+    "English": "Education",
+    "·": "Education",
+    "Afan Oromo": "Education",
+    "Amharic": "Education",
+    "High proficiency in speaking, reading & writing": "Education",
+    ", Ethiopia": "Education",
+    "Filter projects": "Selected work",
+    "All work": "Selected work",
+    "selected projects": "Selected work",
+    "Read project": "Selected work",
+    "THE RESEARCH MINDSET": "Research animations",
+    "Every insight": "Research animations",
+    "starts with": "Research animations",
+    "a question.": "Research animations",
+    "A thoughtful process.": "Research animations",
+    "From the first observation to the bigger picture.": "Research animations",
+    "THE SHAPE OF UNDERSTANDING": "Research animations",
+    "/ 03": "Research animations",
+    "Conceptual visualization:": "Research animations",
+    "ILLUSTRATIVE": "Research animations",
+    "RESEARCH EXPLORER": "Research animations",
+    "FIG. 01 /": "Research animations",
+    "An illustrative three-dimensional statistical surface made of sky-blue grid lines and data points": "Research animations",
+    "x / observations": "Research animations",
+    "y / relationships": "Research animations",
+    "Explore research models": "Research animations",
+    "Pause research animation": "Research animations",
+    "Play research animation": "Research animations",
+    "CONCEPTUAL VISUALIZATION": "Research animations",
+    "Research & writing": "Research and teaching",
+    "Teaching": "Research and teaching",
+    "Credentials": "Research and teaching",
+    "Spatial statistics, public health, energy, and socio-economic research.": "Research and teaching",
+    "Lincoln University faculty directory": "Research and teaching",
+    "ACADEMIC LEADERSHIP": "Research and teaching",
+    "Building places": "Research and teaching",
+    "where ideas grow.": "Research and teaching",
+    "Six years of department leadership, launching an undergraduate Statistics program, establishing computing labs, recruiting faculty, and developing core teaching materials.": "Research and teaching",
+    "12+": "Research and teaching",
+    "weekly credit hours taught,": "Research and teaching",
+    "as documented in the résumé": "Research and teaching",
+    "Courses & mentorship": "Research and teaching",
+    "Biostatistics, econometrics, spatial statistics, regression, mathematics, computer science, and programming in R, SAS, Stata, and SPSS. Graduate mentorship in statistical software and analytical methods.": "Research and teaching",
+    "Practical learning": "Research and teaching",
+    "Graduate data science curricula, accessible lab guides, non-code manuals, and workshops for research staff and water-quality management teams.": "Research and teaching",
+    "International exchange": "Research and teaching",
+    "Visiting-scholar seminar presentations at KU Leuven, Belgium, and HTW Berlin, Germany, connecting analytical research with an international academic community.": "Research and teaching",
+    "Applied analysis & ongoing learning": "Research and teaching",
+    "Exploratory work with public-health, esophageal-cancer, Titanic, infectious-disease, economic, and industry datasets in R, Python, and SQL. Coursework includes Harvard?s dslabs, Davidson?s DVDrental and AdventureWorks datasets, and Excel-based marketing analytics.": "Research and teaching",
+    "Toggle color theme": "Navigation and footer",
+    "Switch between light and dark mode": "Navigation and footer",
+    "Light and dark appearance": "Navigation and footer"
+  }
+}

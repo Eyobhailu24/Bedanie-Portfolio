@@ -1,22 +1,25 @@
 "use client";
-import { ArrowUpRight, BookOpen, GraduationCap, Award } from "lucide-react";
+
+import { usePortfolio, Copy } from "@/components/portfolio-provider";
+import { BookOpen, GraduationCap, Award } from "lucide-react";
 import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs";
-import { credentials, research, profile } from "@/lib/content";
 export function ResearchTabs() {
+  const { content } = usePortfolio();
+  const { credentials, research, profile } = content;
   return (
     <Tabs defaultValue="research" className="research-tabs">
       <TabsList className="research-tab-list">
         <TabsTrigger value="research">
           <BookOpen size={16} />
-          Research & writing
+          <Copy text={"Research & writing"} />
         </TabsTrigger>
         <TabsTrigger value="teaching">
           <GraduationCap size={17} />
-          Teaching
+          <Copy text={"Teaching"} />
         </TabsTrigger>
         <TabsTrigger value="credentials">
           <Award size={16} />
-          Credentials
+          <Copy text={"Credentials"} />
         </TabsTrigger>
       </TabsList>
       <TabsContent value="research" className="research-tab-content">
@@ -25,7 +28,10 @@ export function ResearchTabs() {
             <article className="research-card" key={item.title}>
               <div className="research-card-top">
                 <span className="eyebrow">{item.type}</span>
-                <span className="research-index">0{i + 1}</span>
+                <span className="research-index">
+                  <Copy text={"0"} />
+                  {i + 1}
+                </span>
               </div>
               <h3>{item.title}</h3>
               <p>{item.description}</p>
@@ -34,71 +40,93 @@ export function ResearchTabs() {
         </div>
         <div className="research-footnote">
           <p>
-            Spatial statistics, public health, energy, and socio-economic
-            research.
+            <Copy
+              text={
+                "Spatial statistics, public health, energy, and socio-economic research."
+              }
+            />
           </p>
           <a href={profile.faculty} target="_blank" rel="noreferrer">
-            Lincoln University faculty directory <ArrowUpRight size={16} />
+            <Copy text={"Lincoln University faculty directory"} />
           </a>
         </div>
       </TabsContent>
       <TabsContent value="teaching" className="research-tab-content">
         <div className="teaching-grid">
           <article>
-            <span className="eyebrow">ACADEMIC LEADERSHIP</span>
+            <span className="eyebrow">
+              <Copy text={"ACADEMIC LEADERSHIP"} />
+            </span>
             <h3>
-              Building places
+              <Copy text={"Building places"} />
               <br />
-              where ideas grow.
+              <Copy text={"where ideas grow."} />
             </h3>
             <p>
-              Six years of department leadership, launching an undergraduate
-              Statistics program, establishing computing labs, recruiting
-              faculty, and developing core teaching materials.
+              <Copy
+                text={
+                  "Six years of department leadership, launching an undergraduate Statistics program, establishing computing labs, recruiting faculty, and developing core teaching materials."
+                }
+              />
             </p>
             <div className="teaching-stat">
-              <strong>12+</strong>
+              <strong>
+                <Copy text={"12+"} />
+              </strong>
               <span>
-                weekly credit hours taught,
+                <Copy text={"weekly credit hours taught,"} />
                 <br />
-                as documented in the résumé
+                <Copy text={"as documented in the résumé"} />
               </span>
             </div>
           </article>
           <div className="teaching-details">
             <div>
-              <h4>Courses & mentorship</h4>
+              <h4>
+                <Copy text={"Courses & mentorship"} />
+              </h4>
               <p>
-                Biostatistics, econometrics, spatial statistics, regression,
-                mathematics, computer science, and programming in R, SAS, Stata,
-                and SPSS. Graduate mentorship in statistical software and
-                analytical methods.
+                <Copy
+                  text={
+                    "Biostatistics, econometrics, spatial statistics, regression, mathematics, computer science, and programming in R, SAS, Stata, and SPSS. Graduate mentorship in statistical software and analytical methods."
+                  }
+                />
               </p>
             </div>
             <div>
-              <h4>Practical learning</h4>
+              <h4>
+                <Copy text={"Practical learning"} />
+              </h4>
               <p>
-                Graduate data science curricula, accessible lab guides, non-code
-                manuals, and workshops for research staff and water-quality
-                management teams.
+                <Copy
+                  text={
+                    "Graduate data science curricula, accessible lab guides, non-code manuals, and workshops for research staff and water-quality management teams."
+                  }
+                />
               </p>
             </div>
             <div>
-              <h4>International exchange</h4>
+              <h4>
+                <Copy text={"International exchange"} />
+              </h4>
               <p>
-                Visiting-scholar seminar presentations at KU Leuven, Belgium,
-                and HTW Berlin, Germany, connecting analytical research with an
-                international academic community.
+                <Copy
+                  text={
+                    "Visiting-scholar seminar presentations at KU Leuven, Belgium, and HTW Berlin, Germany, connecting analytical research with an international academic community."
+                  }
+                />
               </p>
             </div>
             <div>
-              <h4>Applied analysis & ongoing learning</h4>
+              <h4>
+                <Copy text={"Applied analysis & ongoing learning"} />
+              </h4>
               <p>
-                Exploratory work with public-health, esophageal-cancer, Titanic,
-                infectious-disease, economic, and industry datasets in R,
-                Python, and SQL. Coursework includes Harvard?s dslabs,
-                Davidson?s DVDrental and AdventureWorks datasets, and
-                Excel-based marketing analytics.
+                <Copy
+                  text={
+                    "Exploratory work with public-health, esophageal-cancer, Titanic, infectious-disease, economic, and industry datasets in R, Python, and SQL. Coursework includes Harvard?s dslabs, Davidson?s DVDrental and AdventureWorks datasets, and Excel-based marketing analytics."
+                  }
+                />
               </p>
             </div>
           </div>

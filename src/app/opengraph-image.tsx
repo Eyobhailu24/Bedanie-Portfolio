@@ -1,8 +1,13 @@
 ﻿import { ImageResponse } from "next/og";
-export const alt = "Bedanie G. Bulty, PhD | Turning data into discovery.";
+import { getSnapshot } from "@/lib/portfolio-store";
+import { translate } from "@/lib/portfolio-schema";
+export const dynamic = "force-dynamic";
+export const alt = "Research portfolio";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
-export default function Image() {
+export default async function Image() {
+  const { data } = await getSnapshot();
+  const accent = data.settings.darkAccent;
   return new ImageResponse(
     <div
       style={{
@@ -19,35 +24,28 @@ export default function Image() {
       <div
         style={{
           display: "flex",
-          alignItems: "center",
-          gap: 15,
-          fontSize: 20,
+          fontSize: 21,
           letterSpacing: 3,
-          color: "#69ccff",
+          color: accent,
         }}
       >
-        <div
-          style={{
-            width: 10,
-            height: 10,
-            borderRadius: 10,
-            background: "#69ccff",
-          }}
-        />
-        BEDANIE G. BULTY, PhD
+        {data.profile.name}
       </div>
       <div
         style={{
           display: "flex",
           flexDirection: "column",
-          fontSize: 92,
+          fontSize: 84,
           fontWeight: 700,
-          letterSpacing: -4,
-          lineHeight: 1.08,
+          letterSpacing: -3,
+          lineHeight: 1.1,
         }}
       >
-        <span>Turning data</span>
-        <span style={{ color: "#69ccff" }}>into discovery.</span>
+        <span>{translate(data, "Turning data")}</span>
+        <span style={{ color: accent }}>
+          {translate(data, "into ")}
+          {translate(data, "discovery.")}
+        </span>
       </div>
       <div
         style={{
@@ -56,12 +54,12 @@ export default function Image() {
           alignItems: "center",
           paddingTop: 25,
           borderTop: "1px solid #22344e",
-          fontSize: 20,
+          fontSize: 19,
           color: "#a4b5cd",
         }}
       >
-        <span>Statistics / Machine learning / Research</span>
-        <span>Lincoln University, Missouri</span>
+        <span>{data.profile.title}</span>
+        <span>{data.profile.location}</span>
       </div>
     </div>,
     size,

@@ -47,3 +47,6 @@ next-env.d.ts
 /playwright-report/
 
 !.env.example
+
+# Private content database and local admin sessions
+/.data/

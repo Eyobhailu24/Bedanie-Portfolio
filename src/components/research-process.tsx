@@ -1,4 +1,5 @@
-﻿"use client";
+"use client";
+import { usePortfolio, Copy } from "@/components/portfolio-provider";
 import { useEffect, useRef, useState } from "react";
 import {
   motion,
@@ -7,24 +8,7 @@ import {
   useScroll,
   useTransform,
 } from "motion/react";
-import { ArrowUpRight, CircleDot } from "lucide-react";
-const steps = [
-  {
-    title: "Observe",
-    label: "Start with a better question.",
-    text: "Understand the context, collect meaningful observations, and look beyond the obvious.",
-  },
-  {
-    title: "Model",
-    label: "Give complexity a structure.",
-    text: "Bring statistical methods and machine learning together to explore patterns and relationships.",
-  },
-  {
-    title: "Translate",
-    label: "Make the evidence matter.",
-    text: "Turn analytical findings into clear explanations, practical decisions, and new questions.",
-  },
-];
+import { CircleDot } from "lucide-react";
 const points = Array.from({ length: 30 }, (_, i) => ({
   x: 50 + ((((Math.sin(i * 127.1 + 311.7) * 43758.5453) % 1) + 1) % 1) * 410,
   y: 48 + ((((Math.sin(i * 269.5 + 183.3) * 43758.5453) % 1) + 1) % 1) * 290,
@@ -41,6 +25,8 @@ function position(i: number, stage: number) {
   };
 }
 export function ResearchProcess() {
+  const { content, t } = usePortfolio();
+  const steps = content.steps;
   const ref = useRef<HTMLElement>(null);
   const [active, setActive] = useState(0);
   const manualSelection = useRef(false);
@@ -97,19 +83,21 @@ export function ResearchProcess() {
             <span>
               <CircleDot size={13} />
             </span>
-            THE RESEARCH MINDSET
+            <Copy text={"THE RESEARCH MINDSET"} />
           </div>
           <h2 id="process-title">
-            Every insight
+            <Copy text={"Every insight"} />
             <br />
-            starts with
+            <Copy text={"starts with"} />
             <br />
-            <em>a question.</em>
+            <em>
+              <Copy text={"a question."} />
+            </em>
           </h2>
           <p className="process-intro">
-            A thoughtful process.
+            <Copy text={"A thoughtful process."} />
             <br />
-            From the first observation to the bigger picture.
+            <Copy text={"From the first observation to the bigger picture."} />
           </p>
           <div className="process-steps">
             {steps.map((step, i) => (
@@ -122,25 +110,32 @@ export function ResearchProcess() {
                   setActive(i);
                 }}
               >
-                <span>0{i + 1}</span>
+                <span>
+                  <Copy text={"0"} />
+                  {i + 1}
+                </span>
                 <div>
                   <strong>{step.title}</strong>
                   <p>{step.text}</p>
                 </div>
-                <ArrowUpRight size={17} />
               </button>
             ))}
           </div>
         </div>
         <div className="process-visual">
           <div className="process-visual-header">
-            <span>THE SHAPE OF UNDERSTANDING</span>
-            <span>0{active + 1} / 03</span>
+            <span>
+              <Copy text={"THE SHAPE OF UNDERSTANDING"} />
+            </span>
+            <span>
+              <Copy text={"0"} />
+              {active + 1} <Copy text={"/ 03"} />
+            </span>
           </div>
           <svg
             viewBox="0 0 520 390"
             role="img"
-            aria-label={"Conceptual visualization: " + steps[active].title}
+            aria-label={t("Conceptual visualization: ") + steps[active].title}
           >
             <defs>
               <pattern
@@ -191,7 +186,9 @@ export function ResearchProcess() {
           <div className="process-visual-bottom">
             <span className="signal-dot" />
             <p>{steps[active].label}</p>
-            <span>ILLUSTRATIVE</span>
+            <span>
+              <Copy text={"ILLUSTRATIVE"} />
+            </span>
           </div>
         </div>
       </div>

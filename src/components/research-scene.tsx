@@ -1,29 +1,9 @@
-﻿"use client";
+"use client";
+import { usePortfolio, Copy } from "@/components/portfolio-provider";
 import { useEffect, useRef, useState } from "react";
 import { useTheme } from "next-themes";
 import { useReducedMotion } from "motion/react";
-import { Pause, Play, MoveUpRight, ScanLine } from "lucide-react";
-
-const models = [
-  {
-    name: "Spatial models",
-    label: "Mapping relationships across space.",
-    code: "SPATIAL FIELD",
-    formula: "f(x, y) → insight",
-  },
-  {
-    name: "Machine learning",
-    label: "Finding structure in complex data.",
-    code: "PREDICTIVE SURFACE",
-    formula: "X → model → Y",
-  },
-  {
-    name: "Statistical inference",
-    label: "Connecting observations to understanding.",
-    code: "PROBABILITY FIELD",
-    formula: "data → evidence",
-  },
-];
+import { Pause, Play, ScanLine } from "lucide-react";
 function surface(x: number, z: number, t: number, mode: number) {
   if (mode === 0)
     return (
@@ -39,6 +19,8 @@ function surface(x: number, z: number, t: number, mode: number) {
 }
 
 export function ResearchScene() {
+  const { content, t } = usePortfolio();
+  const models = content.models;
   const canvas = useRef<HTMLCanvasElement>(null);
   const pointer = useRef({ x: 0, y: 0 });
   const previousMode = useRef(0);
@@ -192,14 +174,19 @@ export function ResearchScene() {
       <div className="scene-topline">
         <span>
           <ScanLine size={13} />
-          RESEARCH EXPLORER
+          <Copy text={"RESEARCH EXPLORER"} />
         </span>
-        <span>FIG. 01 / {models[mode].code}</span>
+        <span>
+          <Copy text={"FIG. 01 / "} />
+          {models[mode].code}
+        </span>
       </div>
       <div
         className="surface-display"
         role="img"
-        aria-label="An illustrative three-dimensional statistical surface made of sky-blue grid lines and data points"
+        aria-label={t(
+          "An illustrative three-dimensional statistical surface made of sky-blue grid lines and data points",
+        )}
       >
         <svg
           className="surface-fallback"
@@ -247,21 +234,19 @@ export function ResearchScene() {
           ))}
         </svg>
         <canvas ref={canvas} aria-hidden="true" />
-        <span className="axis axis-x">x / observations</span>
-        <span className="axis axis-y">y / relationships</span>
+        <span className="axis axis-x">
+          <Copy text={"x / observations"} />
+        </span>
+        <span className="axis axis-y">
+          <Copy text={"y / relationships"} />
+        </span>
         <span className="surface-formula">{models[mode].formula}</span>
-        <div className="surface-annotation">
-          <span className="signal-dot" />
-          <span>
-            Patterns emerge.
-            <br />
-            <strong>Understanding follows.</strong>
-          </span>
-          <MoveUpRight size={17} />
-        </div>
       </div>
       <div className="scene-controls">
-        <div className="model-options" aria-label="Explore research models">
+        <div
+          className="model-options"
+          aria-label={t("Explore research models")}
+        >
           {models.map((model, i) => (
             <button
               type="button"
@@ -277,7 +262,9 @@ export function ResearchScene() {
           type="button"
           className="scene-pause"
           aria-label={
-            running ? "Pause research animation" : "Play research animation"
+            running
+              ? t("Pause research animation")
+              : t("Play research animation")
           }
           aria-pressed={!running}
           onClick={() => setRunning(!running)}
@@ -287,7 +274,9 @@ export function ResearchScene() {
       </div>
       <div className="scene-caption">
         <span aria-live="polite">{models[mode].label}</span>
-        <span>CONCEPTUAL VISUALIZATION</span>
+        <span>
+          <Copy text={"CONCEPTUAL VISUALIZATION"} />
+        </span>
       </div>
     </div>
   );

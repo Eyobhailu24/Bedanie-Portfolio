@@ -1,8 +1,9 @@
-﻿"use client";
+"use client";
+import { usePortfolio, Copy } from "@/components/portfolio-provider";
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { ArrowUpRight, Menu } from "lucide-react";
+import { Menu } from "lucide-react";
 import {
   Sheet,
   SheetContent,
@@ -12,14 +13,9 @@ import {
 } from "@/components/ui/sheet";
 import { ReadingProgress } from "@/components/motion";
 import { ThemeToggle } from "@/components/theme";
-const links = [
-  { label: "About", id: "about" },
-  { label: "Work", id: "work" },
-  { label: "Expertise", id: "expertise" },
-  { label: "Experience", id: "experience" },
-  { label: "Research", id: "research" },
-];
 export function Header() {
+  const { content, t } = usePortfolio();
+  const links = content.navigation;
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState("");
   const pathname = usePathname();
@@ -56,10 +52,13 @@ export function Header() {
             </svg>
           </span>
           <span className="wordmark-name">
-            BEDANIE BULTY<span>STATISTICS / DATA SCIENCE</span>
+            {content.profile.name.toUpperCase()}
+            <span>
+              <Copy text={"STATISTICS / DATA SCIENCE"} />
+            </span>
           </span>
         </Link>
-        <nav className="desktop-nav" aria-label="Main navigation">
+        <nav className="desktop-nav" aria-label={t("Main navigation")}>
           {links.map((link) => (
             <Link
               key={link.id}
@@ -76,42 +75,42 @@ export function Header() {
         <div className="nav-actions">
           <ThemeToggle />
           <Link href="/#contact" className="nav-contact">
-            Let&apos;s connect <ArrowUpRight size={15} />
+            <Copy text={"Let's connect"} />
           </Link>
           <Sheet open={open} onOpenChange={setOpen}>
             <SheetTrigger asChild>
               <button
                 type="button"
                 className="mobile-menu"
-                aria-label="Open navigation"
+                aria-label={t("Open navigation")}
               >
                 <Menu size={24} />
               </button>
             </SheetTrigger>
             <SheetContent side="right" className="mobile-sheet">
-              <SheetTitle>Explore the portfolio</SheetTitle>
+              <SheetTitle>
+                <Copy text={"Explore the portfolio"} />
+              </SheetTitle>
               <SheetDescription>
-                Research, experience, and ideas.
+                <Copy text={"Research, experience, and ideas."} />
               </SheetDescription>
-              <nav aria-label="Mobile navigation">
-                {[
-                  ...links,
-                  { label: "Education", id: "education" },
-                  { label: "Contact", id: "contact" },
-                ].map((link, i) => (
+              <nav aria-label={t("Mobile navigation")}>
+                {[...links, ...content.mobileNavigation].map((link, i) => (
                   <Link
                     key={link.id}
                     href={"/#" + link.id}
                     onClick={() => setOpen(false)}
                   >
-                    <span>0{i + 1}</span>
+                    <span>
+                      <Copy text={"0"} />
+                      {i + 1}
+                    </span>
                     {link.label}
-                    <ArrowUpRight size={20} />
                   </Link>
                 ))}
               </nav>
               <p className="mobile-menu-note">
-                A little curiosity changes everything.
+                <Copy text={"A little curiosity changes everything."} />
               </p>
             </SheetContent>
           </Sheet>
