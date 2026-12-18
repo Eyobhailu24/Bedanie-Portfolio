@@ -39,7 +39,9 @@ The tests cover project filtering, career filters and accordion details, researc
 - `src/app/work/[slug]/page.tsx` — statically generated project stories.
 - `src/app/globals.css` — design tokens, custom layouts, animation, responsive styles.
 - `src/components/ui/` — editable Radix-based shadcn/ui primitives.
-- `src/components/globe.tsx` — original SVG statistical globe.
+- `src/components/research-scene.tsx` - interactive canvas-based statistical surfaces.
+- `src/components/research-process.tsx` - scroll-driven research workflow.
+- `src/components/theme.tsx` - persistent light/dark appearance with system preference support.
 - `public/images/` — local photographs and original conceptual data illustrations.
 - `public/bedanie-bulty-cv.docx` — public-facing résumé download.
 
@@ -65,8 +67,16 @@ Landscape photographs are illustrative, not photographs of the actual research s
 - Wind turbines: [Unsplash image](https://images.unsplash.com/photo-1466611653911-95081537e5b7).
 - Agricultural landscape: [Unsplash image](https://images.unsplash.com/photo-1500382017468-9049fed747ef).
 
-The globe, scatterplot, sampling diagram, and market trend illustrations are original SVG work. Conceptual charts are labeled and do not present actual research data.
+The statistical surfaces, research workflow, scatterplot, sampling diagram, and market trend illustrations are original canvas and SVG work. Conceptual charts are labeled and do not present actual research data.
 
 ## Updating the design
 
-Fonts: Instrument Serif and Geist. Palette: warm ivory, deep forest green, and muted botanical accents. Reduced-motion preferences disable entrance and continuous decorative animation. All primary controls are keyboard accessible; the mobile navigation supports focus trapping and Escape.
+Fonts: Space Grotesk for headings, Geist for body text, and Geist Mono for scientific labels. Palette: sky blue, cool white, and deep midnight navy. Theme tokens in globals.css control every page and component. Reduced-motion preferences disable entrance and continuous decorative animation. All primary controls are keyboard accessible; the mobile navigation supports focus trapping and Escape.
+
+## Appearance and research interactions
+
+The header toggle switches light and dark themes and saves the choice under `bedanie-theme`. First visits follow the system preference. The theme is applied before hydration to avoid a flash of the wrong appearance.
+
+The hero model explorer changes between spatial, machine-learning, and probability surfaces. Canvas animation is paused off screen, when the tab is hidden, when the visitor pauses it, and when reduced motion is requested. The research workflow uses scrolling to move observations into a fitted model and then into groups; its steps can also be selected with a keyboard or pointer. Reduced-motion visitors receive a static layout with all step descriptions visible. All visualizations are conceptual.
+
+Browser tests run a separate production server on port 3100, leaving the local development preview on port 3000. Theme tests cover appearance persistence, system settings, all-page styling, mobile navigation, contrast, and research controls.

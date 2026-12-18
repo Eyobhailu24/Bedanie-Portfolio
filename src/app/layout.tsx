@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
-import { Geist, Instrument_Serif } from "next/font/google";
+import { Geist, Geist_Mono, Space_Grotesk } from "next/font/google";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { MotionProvider } from "@/components/motion";
+import { ColorThemeProvider } from "@/components/theme";
 import { metadataBase } from "@/lib/site";
 import "./globals.css";
 const geist = Geist({
@@ -10,22 +11,25 @@ const geist = Geist({
   subsets: ["latin"],
   display: "swap",
 });
-const instrument = Instrument_Serif({
-  variable: "--font-instrument",
+const space = Space_Grotesk({
+  variable: "--font-space",
   subsets: ["latin"],
-  weight: "400",
-  style: ["normal", "italic"],
+  display: "swap",
+});
+const mono = Geist_Mono({
+  variable: "--font-geist-mono",
+  subsets: ["latin"],
   display: "swap",
 });
 export const metadata: Metadata = {
   metadataBase,
   alternates: { canonical: "/" },
   title: {
-    default: "Bedanie G. Bulty, PhD — Statistics, Data Science & Research",
-    template: "%s — Bedanie G. Bulty",
+    default: "Bedanie G. Bulty, PhD | Research & Data Science",
+    template: "%s | Bedanie G. Bulty",
   },
   description:
-    "Statistician, data scientist, researcher, and educator with 18+ years of experience. Exploring the intersection of statistics, machine learning, and real-world impact.",
+    "Statistician, data scientist, researcher, and educator with 18+ years of experience. Connecting statistics, machine learning, and real-world discovery.",
   keywords: [
     "Bedanie Bulty",
     "statistician",
@@ -40,8 +44,8 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     siteName: "Bedanie G. Bulty",
-    title: "Making sense of a complex world.",
-    description: "Statistics. Data science. Research with purpose.",
+    title: "Turning data into discovery.",
+    description: "Statistics. Machine learning. Research with purpose.",
   },
   twitter: { card: "summary_large_image" },
 };
@@ -49,16 +53,22 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={geist.variable + " " + instrument.variable}>
+    <html
+      lang="en"
+      suppressHydrationWarning
+      className={geist.variable + " " + space.variable + " " + mono.variable}
+    >
       <body id="top">
-        <MotionProvider>
-          <a className="skip-link" href="#main">
-            Skip to content
-          </a>
-          <Header />
-          {children}
-          <Footer />
-        </MotionProvider>
+        <ColorThemeProvider>
+          <MotionProvider>
+            <a className="skip-link" href="#main">
+              Skip to content
+            </a>
+            <Header />
+            {children}
+            <Footer />
+          </MotionProvider>
+        </ColorThemeProvider>
       </body>
     </html>
   );

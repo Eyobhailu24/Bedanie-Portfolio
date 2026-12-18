@@ -11,7 +11,7 @@ test("project filters, timeline, research tabs, and contact controls work", asyn
   page.on("pageerror", (error) => errors.push(error.message));
   await page.goto("/");
   await expect(page.getByRole("heading", { level: 1 })).toContainText(
-    "Making sense",
+    "Turning data",
   );
   const work = page.locator("#work");
   await expect(work.locator("article")).toHaveCount(6);

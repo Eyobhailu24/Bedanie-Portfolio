@@ -1,4 +1,4 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 import {
   ArrowDown,
   ArrowDownRight,
@@ -13,7 +13,8 @@ import {
   Presentation,
   GraduationCap,
 } from "lucide-react";
-import { DataGlobe } from "@/components/globe";
+import { ResearchScene } from "@/components/research-scene";
+import { ResearchProcess } from "@/components/research-process";
 import { Reveal } from "@/components/motion";
 import { ProjectGrid } from "@/components/project-grid";
 import { Journey } from "@/components/journey";
@@ -51,35 +52,44 @@ export default function Home() {
   return (
     <main id="main">
       <section className="hero" aria-labelledby="hero-heading">
+        <div className="hero-ambient" aria-hidden="true" />
         <div className="container hero-grid">
           <div className="hero-copy">
-            <div className="hero-intro">
-              <span className="small-line" />
-              BEDANIE G. BULTY, PhD
+            <div className="hero-status">
+              <span className="signal-dot" />
+              RESEARCH WITH PURPOSE
             </div>
+            <p className="hero-name">
+              Bedanie G. Bulty, <span>PhD</span>
+            </p>
             <h1 id="hero-heading">
-              Making sense
+              Turning data
               <br />
-              of a complex
-              <br />
-              <em>world.</em>
-              <span className="hero-asterisk">✳</span>
+              into <span>discovery.</span>
             </h1>
+            <div className="hero-disciplines">
+              <span>Statistician</span>
+              <span>Data scientist</span>
+              <span>Educator</span>
+            </div>
             <p className="hero-description">
-              I turn complex data into meaningful insights.
-              <br className="desktop-break" /> Statistician, data scientist, and
-              educator connecting
-              <br className="desktop-break" /> rigorous research with real-world
-              possibilities.
+              I explore the patterns that connect our world. Bringing
+              statistical rigor and machine learning to questions that
+              matter&mdash;in science, the environment, and people&apos;s lives.
             </p>
             <div className="hero-actions">
               <Button asChild className="primary-button">
                 <a href="#work">
-                  Explore my work <ArrowUpRight size={17} />
+                  Explore my research <ArrowUpRight size={17} />
                 </a>
               </Button>
-              <a href="/bedanie-bulty-cv.docx" download className="text-link">
-                Download CV <Download size={16} />
+              <a
+                href="/bedanie-bulty-cv.docx"
+                download
+                className="secondary-button"
+              >
+                <Download size={16} />
+                Download CV
               </a>
             </div>
             <a
@@ -88,24 +98,43 @@ export default function Home() {
               rel="noreferrer"
               className="hero-affiliation"
             >
-              <span className="status-dot" />
-              Postdoctoral Research Associate
-              <span className="affiliation-divider">/</span>
-              <span>Lincoln University</span>
-              <ArrowUpRight size={12} />
+              <span className="affiliation-icon">
+                <GraduationCap size={19} />
+              </span>
+              <span>
+                <strong>Lincoln University</strong>
+                <span>Postdoctoral Research Associate / Missouri, USA</span>
+              </span>
+              <ArrowUpRight size={14} />
             </a>
           </div>
           <div className="hero-art">
-            <DataGlobe />
+            <ResearchScene />
           </div>
         </div>
         <div className="container hero-bottom">
-          <span>
-            STATISTICS <span className="tiny-star">✳</span> DATA SCIENCE{" "}
-            <span className="tiny-star">✳</span> HUMAN IMPACT
-          </span>
-          <a href="#about">
-            A little further down <ArrowDown size={15} />
+          <div className="hero-bottom-note">
+            <span className="hero-experience">
+              18<span>+</span>
+            </span>
+            <p>
+              Years connecting
+              <br />
+              <strong>data to understanding.</strong>
+            </p>
+          </div>
+          <div className="hero-focus">
+            <span>RESEARCH FOCUS</span>
+            <p>
+              Statistical inference <i>/</i> Spatial analytics <i>/</i> AI &amp;
+              ML
+            </p>
+          </div>
+          <a href="#about" className="scroll-cue">
+            <span>SCROLL TO EXPLORE</span>
+            <span className="scroll-cue-icon">
+              <ArrowDown size={16} />
+            </span>
           </a>
         </div>
       </section>
@@ -178,6 +207,8 @@ export default function Home() {
           </Reveal>
         </div>
       </section>
+
+      <ResearchProcess />
 
       <section id="work" className="section work-section">
         <div className="container">

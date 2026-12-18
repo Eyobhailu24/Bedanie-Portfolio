@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -11,7 +11,7 @@ import {
   SheetDescription,
 } from "@/components/ui/sheet";
 import { ReadingProgress } from "@/components/motion";
-
+import { ThemeToggle } from "@/components/theme";
 const links = [
   { label: "About", id: "about" },
   { label: "Work", id: "work" },
@@ -33,8 +33,9 @@ export function Header() {
       },
       { rootMargin: "-15% 0px -65% 0px", threshold: 0 },
     );
-    const sections = document.querySelectorAll("main section[id]");
-    sections.forEach((section) => observer.observe(section));
+    document
+      .querySelectorAll("main section[id]")
+      .forEach((section) => observer.observe(section));
     return () => observer.disconnect();
   }, [pathname]);
   return (
@@ -42,9 +43,20 @@ export function Header() {
       <ReadingProgress />
       <div className="container nav-inner">
         <Link href="/" className="wordmark">
-          b<span className="wordmark-dot">.</span>
+          <span className="brand-symbol" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none">
+              <path
+                d="m7 22 9-13 9 13M7 22h18"
+                stroke="currentColor"
+                strokeWidth="1.3"
+              />
+              <circle cx="7" cy="22" r="3" fill="currentColor" />
+              <circle cx="16" cy="9" r="3" fill="currentColor" />
+              <circle cx="25" cy="22" r="3" fill="currentColor" />
+            </svg>
+          </span>
           <span className="wordmark-name">
-            BEDANIE BULTY<span>RESEARCHER & DATA SCIENTIST</span>
+            BEDANIE BULTY<span>STATISTICS / DATA SCIENCE</span>
           </span>
         </Link>
         <nav className="desktop-nav" aria-label="Main navigation">
@@ -61,40 +73,49 @@ export function Header() {
             </Link>
           ))}
         </nav>
-        <Link href="/#contact" className="nav-contact">
-          Let’s connect <ArrowUpRight size={15} />
-        </Link>
-        <Sheet open={open} onOpenChange={setOpen}>
-          <SheetTrigger asChild>
-            <button className="mobile-menu" aria-label="Open navigation">
-              <Menu size={25} />
-            </button>
-          </SheetTrigger>
-          <SheetContent side="right" className="mobile-sheet">
-            <SheetTitle className="font-serif text-3xl">Explore</SheetTitle>
-            <SheetDescription>
-              Research, experience, and ideas.
-            </SheetDescription>
-            <nav aria-label="Mobile navigation">
-              {[
-                ...links,
-                { label: "Education", id: "education" },
-                { label: "Contact", id: "contact" },
-              ].map((link, i) => (
-                <Link
-                  key={link.id}
-                  href={"/#" + link.id}
-                  onClick={() => setOpen(false)}
-                >
-                  <span>0{i + 1}</span>
-                  {link.label}
-                  <ArrowUpRight size={22} />
-                </Link>
-              ))}
-            </nav>
-            <p className="mobile-menu-note">Making sense of a complex world.</p>
-          </SheetContent>
-        </Sheet>
+        <div className="nav-actions">
+          <ThemeToggle />
+          <Link href="/#contact" className="nav-contact">
+            Let&apos;s connect <ArrowUpRight size={15} />
+          </Link>
+          <Sheet open={open} onOpenChange={setOpen}>
+            <SheetTrigger asChild>
+              <button
+                type="button"
+                className="mobile-menu"
+                aria-label="Open navigation"
+              >
+                <Menu size={24} />
+              </button>
+            </SheetTrigger>
+            <SheetContent side="right" className="mobile-sheet">
+              <SheetTitle>Explore the portfolio</SheetTitle>
+              <SheetDescription>
+                Research, experience, and ideas.
+              </SheetDescription>
+              <nav aria-label="Mobile navigation">
+                {[
+                  ...links,
+                  { label: "Education", id: "education" },
+                  { label: "Contact", id: "contact" },
+                ].map((link, i) => (
+                  <Link
+                    key={link.id}
+                    href={"/#" + link.id}
+                    onClick={() => setOpen(false)}
+                  >
+                    <span>0{i + 1}</span>
+                    {link.label}
+                    <ArrowUpRight size={20} />
+                  </Link>
+                ))}
+              </nav>
+              <p className="mobile-menu-note">
+                A little curiosity changes everything.
+              </p>
+            </SheetContent>
+          </Sheet>
+        </div>
       </div>
     </header>
   );
