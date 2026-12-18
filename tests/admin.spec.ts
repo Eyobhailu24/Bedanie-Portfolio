@@ -294,7 +294,11 @@ test("public pages have no diagonal-arrow icons, photo cards, or overlay annotat
 }) => {
   await page.goto("/");
   await expect(page.locator(".surface-annotation")).toHaveCount(0);
-  await expect(page.locator("main img")).toHaveCount(0);
+  await expect(page.locator("#work img")).toHaveCount(0);
+  await expect(page.locator(".hero-portrait-image")).toHaveCount(1);
+  await expect(page.locator(".project-watermark,.research-index,.expertise-card-top > span")).toHaveCount(0);
+  const labels = await page.locator(".section-label").allTextContents();
+  expect(labels.every((label) => !/0[1-7]/.test(label))).toBe(true);
   await expect(
     page.locator(
       ".lucide-arrow-up-right,.lucide-arrow-down-right,.lucide-move-up-right",

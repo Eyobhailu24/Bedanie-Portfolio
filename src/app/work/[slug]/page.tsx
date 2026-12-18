@@ -41,10 +41,6 @@ export default async function ProjectPage({
         </Link>
         <div className="project-page-heading">
           <span className="section-label">
-            <span>
-              <Copy text={"PROJECT "} />
-              {project.number} <Copy text={"/"} />
-            </span>
             {project.category}
           </span>
           <h1>
@@ -89,7 +85,7 @@ export default async function ProjectPage({
           <div className="project-narrative">
             <Reveal>
               <span className="eyebrow">
-                <Copy text={"01 / CONTEXT"} />
+                <Copy text={"CONTEXT"} />
               </span>
               <h2>
                 <Copy text={"The question"} />
@@ -102,7 +98,7 @@ export default async function ProjectPage({
             </Reveal>
             <Reveal>
               <span className="eyebrow">
-                <Copy text={"02 / APPROACH"} />
+                <Copy text={"APPROACH"} />
               </span>
               <h2>
                 <Copy text={"From complexity"} />
@@ -114,7 +110,7 @@ export default async function ProjectPage({
               <ol>
                 {project.approach.map((step, i) => (
                   <li key={i}>
-                    <span>{String(i + 1).padStart(2, "0")}</span>
+                    <span className="approach-dot" aria-hidden="true" />
                     <p>{step}</p>
                   </li>
                 ))}
@@ -122,7 +118,7 @@ export default async function ProjectPage({
             </Reveal>
             <Reveal>
               <span className="eyebrow">
-                <Copy text={"03 / CONTRIBUTION"} />
+                <Copy text={"CONTRIBUTION"} />
               </span>
               <h2>
                 <Copy text={"Bringing it"} />

@@ -16,10 +16,14 @@ for (const theme of ["light", "dark"] as const) {
       await page.goto("/");
       await expect(page.locator("html")).toHaveClass(new RegExp(theme));
       await page.evaluate(() => document.fonts.ready);
-      await expect(page.locator(".surface-display")).toHaveAttribute(
-        "data-ready",
-        "true",
-      );
+      await expect(page.locator(".hero-portrait-image")).toBeVisible();
+      await expect
+        .poll(() =>
+          page.locator(".hero-portrait-image").evaluate(
+            (img: HTMLImageElement) => img.complete && img.naturalWidth > 0,
+          ),
+        )
+        .toBe(true);
       await page.screenshot({
         path: "artifacts/hero-" + theme + ".png",
         animations: "disabled",
@@ -62,30 +66,15 @@ test("theme follows the system until a choice is saved", async ({ page }) => {
   await page.emulateMedia({ colorScheme: "light" });
   await expect(page.locator("html")).toHaveClass(/light/);
 });
-test("research model controls and methodology are interactive", async ({
+test("portrait replaces the model explorer and methodology remains interactive", async ({
   page,
 }) => {
   await page.goto("/");
-  await page
-    .getByRole("button", { name: "Machine learning", exact: true })
-    .click();
-  await expect(page.locator(".scene-caption")).toContainText(
-    "Finding structure",
+  await expect(page.locator(".hero-portrait-image")).toHaveAttribute(
+    "alt",
+    /Bedanie/,
   );
-  await expect(
-    page.getByRole("button", { name: "Machine learning", exact: true }),
-  ).toHaveAttribute("aria-pressed", "true");
-  await page
-    .getByRole("button", { name: "Statistical inference", exact: true })
-    .click();
-  await expect(page.locator(".scene-caption")).toContainText(
-    "Connecting observations",
-  );
-  await page.getByRole("button", { name: "Pause research animation" }).click();
-  await expect(
-    page.getByRole("button", { name: "Play research animation" }),
-  ).toHaveAttribute("aria-pressed", "true");
-  await page.getByRole("button", { name: "Play research animation" }).click();
+  await expect(page.locator(".research-scene")).toHaveCount(0);
   await page.locator(".process-step").nth(2).click();
   await expect(page.locator(".process-visual-bottom")).toContainText(
     "Make the evidence matter.",

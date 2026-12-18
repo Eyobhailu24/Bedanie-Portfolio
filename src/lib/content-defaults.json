@@ -219,7 +219,11 @@
       "title": "A clearer picture of water quality",
       "subtitle": "Data integration & environmental intelligence",
       "category": "Environment",
-      "tags": ["API pipelines", "Statistical analysis", "Visualization"],
+      "tags": [
+        "API pipelines",
+        "Statistical analysis",
+        "Visualization"
+      ],
       "organization": "DAPS · DC watershed initiatives",
       "context": "Water-quality management depends on bringing together information from different sources. At DAPS, Bedanie worked on data integration and advanced analytics to help teams understand conditions across Washington, DC watersheds.",
       "approach": [
@@ -237,7 +241,11 @@
       "title": "Finding patterns in the wind",
       "subtitle": "Spatial statistics & renewable energy",
       "category": "Environment",
-      "tags": ["R", "Spatial statistics", "Forecasting"],
+      "tags": [
+        "R",
+        "Spatial statistics",
+        "Forecasting"
+      ],
       "organization": "Research · Ethiopia",
       "context": "Wind varies across both geography and time. Bedanie’s research investigates those dependencies to support meteorological analysis and wind-speed forecasting in Ethiopia.",
       "approach": [
@@ -255,7 +263,11 @@
       "title": "Learning from the missing responses",
       "subtitle": "Machine learning & survey methodology",
       "category": "Research",
-      "tags": ["Machine learning", "PCA", "Survey data"],
+      "tags": [
+        "Machine learning",
+        "PCA",
+        "Survey data"
+      ],
       "organization": "Lincoln University · Missouri",
       "context": "Survey response patterns can shape what researchers learn from a dataset. As a postdoctoral research associate, Bedanie applies statistical and machine learning methods to survey datasets and response-rate trends.",
       "approach": [
@@ -273,7 +285,11 @@
       "title": "Building confidence through sampling",
       "subtitle": "Electoral auditing & statistical design",
       "category": "Consulting",
-      "tags": ["Stratified sampling", "PPS", "Quality assurance"],
+      "tags": [
+        "Stratified sampling",
+        "PPS",
+        "Quality assurance"
+      ],
       "organization": "ECES & UNDP · Ethiopia",
       "context": "A pilot digitization and voter-registration audit required a statistically grounded approach to selecting records and evaluating data quality. Bedanie provided technical consulting for ECES and UNDP.",
       "approach": [
@@ -291,7 +307,11 @@
       "title": "Turning market signals into strategy",
       "subtitle": "Forecasting & business feasibility",
       "category": "Consulting",
-      "tags": ["R & SPSS", "Time series", "Financial analysis"],
+      "tags": [
+        "R & SPSS",
+        "Time series",
+        "Financial analysis"
+      ],
       "organization": "OVID Real Estate · Ethiopia",
       "context": "At OVID Real Estate, Bedanie used market research, predictive modeling, and feasibility studies to help leadership evaluate business opportunities.",
       "approach": [
@@ -309,7 +329,11 @@
       "title": "Evidence from the field",
       "subtitle": "Survey operations & public-interest research",
       "category": "Research",
-      "tags": ["Study design", "Field surveys", "Predictive analytics"],
+      "tags": [
+        "Study design",
+        "Field surveys",
+        "Predictive analytics"
+      ],
       "organization": "Project work · 2013–2025",
       "context": "Across national and international initiatives, Bedanie has worked as a researcher, statistician, data analyst, and survey supervisor on socio-economic, institutional, and agricultural studies in Ethiopia.",
       "approach": [
@@ -521,7 +545,6 @@
     "siteDescription": "Statistician, data scientist, researcher, and educator with 18+ years of experience. Connecting statistics, machine learning, and real-world discovery."
   },
   "copy": {
-    "0": "0",
     "3": "3",
     "6": "6",
     "18": "18",
@@ -532,22 +555,17 @@
     "This page couldn’t be found. There’s still plenty to explore.": "This page couldn’t be found. There’s still plenty to explore.",
     "Return home": "Return home",
     "All selected work": "All selected work",
-    "PROJECT": "PROJECT",
     "/": "/",
     ".": ".",
     "METHODS & TOOLS": "METHODS & TOOLS",
     "Discuss this work": "Discuss this work",
-    "01 / CONTEXT": "01 / CONTEXT",
     "The question": "The question",
     "behind the work.": "behind the work.",
-    "02 / APPROACH": "02 / APPROACH",
     "From complexity": "From complexity",
     "to understanding.": "to understanding.",
-    "03 / CONTRIBUTION": "03 / CONTRIBUTION",
     "Bringing it": "Bringing it",
     "all together.": "all together.",
     "CONTINUE EXPLORING / NEXT PROJECT": "CONTINUE EXPLORING / NEXT PROJECT",
-    "07 /": "07 /",
     "LET’S CONNECT": "LET’S CONNECT",
     "Good questions.": "Good questions.",
     "Better possibilities.": "Better possibilities.",
@@ -649,18 +667,8 @@
     "A thoughtful process.": "A thoughtful process.",
     "From the first observation to the bigger picture.": "From the first observation to the bigger picture.",
     "THE SHAPE OF UNDERSTANDING": "THE SHAPE OF UNDERSTANDING",
-    "/ 03": "/ 03",
     "Conceptual visualization:": "Conceptual visualization:",
     "ILLUSTRATIVE": "ILLUSTRATIVE",
-    "RESEARCH EXPLORER": "RESEARCH EXPLORER",
-    "FIG. 01 /": "FIG. 01 /",
-    "An illustrative three-dimensional statistical surface made of sky-blue grid lines and data points": "An illustrative three-dimensional statistical surface made of sky-blue grid lines and data points",
-    "x / observations": "x / observations",
-    "y / relationships": "y / relationships",
-    "Explore research models": "Explore research models",
-    "Pause research animation": "Pause research animation",
-    "Play research animation": "Play research animation",
-    "CONCEPTUAL VISUALIZATION": "CONCEPTUAL VISUALIZATION",
     "Research & writing": "Research & writing",
     "Teaching": "Teaching",
     "Credentials": "Credentials",
@@ -683,10 +691,16 @@
     "Exploratory work with public-health, esophageal-cancer, Titanic, infectious-disease, economic, and industry datasets in R, Python, and SQL. Coursework includes Harvard?s dslabs, Davidson?s DVDrental and AdventureWorks datasets, and Excel-based marketing analytics.": "Exploratory work with public-health, esophageal-cancer, Titanic, infectious-disease, economic, and industry datasets in R, Python, and SQL. Coursework includes Harvard's dslabs, Davidson's DVDrental and AdventureWorks datasets, and Excel-based marketing analytics.",
     "Toggle color theme": "Toggle color theme",
     "Switch between light and dark mode": "Switch between light and dark mode",
-    "Light and dark appearance": "Light and dark appearance"
+    "Light and dark appearance": "Light and dark appearance",
+    "CONTEXT": "CONTEXT",
+    "APPROACH": "APPROACH",
+    "CONTRIBUTION": "CONTRIBUTION",
+    "CURIOSITY, MADE HUMAN.": "CURIOSITY, MADE HUMAN.",
+    "A LIFE IN RESEARCH": "A LIFE IN RESEARCH",
+    "Grounded in curiosity.": "Grounded in curiosity.",
+    "Guided by evidence.": "Guided by evidence."
   },
   "copyGroups": {
-    "0": "Research animations",
     "3": "About",
     "6": "About",
     "18": "About",
@@ -697,22 +711,17 @@
     "This page couldn’t be found. There’s still plenty to explore.": "Other pages",
     "Return home": "Other pages",
     "All selected work": "Project pages",
-    "PROJECT": "Project pages",
     "/": "Project pages",
     ".": "Project pages",
     "METHODS & TOOLS": "Project pages",
     "Discuss this work": "Project pages",
-    "01 / CONTEXT": "Project pages",
     "The question": "Project pages",
     "behind the work.": "Project pages",
-    "02 / APPROACH": "Project pages",
     "From complexity": "Project pages",
     "to understanding.": "Project pages",
-    "03 / CONTRIBUTION": "Project pages",
     "Bringing it": "Project pages",
     "all together.": "Project pages",
     "CONTINUE EXPLORING / NEXT PROJECT": "Project pages",
-    "07 /": "Contact",
     "LET’S CONNECT": "Contact",
     "Good questions.": "Contact",
     "Better possibilities.": "Contact",
@@ -814,18 +823,8 @@
     "A thoughtful process.": "Research animations",
     "From the first observation to the bigger picture.": "Research animations",
     "THE SHAPE OF UNDERSTANDING": "Research animations",
-    "/ 03": "Research animations",
     "Conceptual visualization:": "Research animations",
     "ILLUSTRATIVE": "Research animations",
-    "RESEARCH EXPLORER": "Research animations",
-    "FIG. 01 /": "Research animations",
-    "An illustrative three-dimensional statistical surface made of sky-blue grid lines and data points": "Research animations",
-    "x / observations": "Research animations",
-    "y / relationships": "Research animations",
-    "Explore research models": "Research animations",
-    "Pause research animation": "Research animations",
-    "Play research animation": "Research animations",
-    "CONCEPTUAL VISUALIZATION": "Research animations",
     "Research & writing": "Research and teaching",
     "Teaching": "Research and teaching",
     "Credentials": "Research and teaching",
@@ -848,6 +847,13 @@
     "Exploratory work with public-health, esophageal-cancer, Titanic, infectious-disease, economic, and industry datasets in R, Python, and SQL. Coursework includes Harvard?s dslabs, Davidson?s DVDrental and AdventureWorks datasets, and Excel-based marketing analytics.": "Research and teaching",
     "Toggle color theme": "Navigation and footer",
     "Switch between light and dark mode": "Navigation and footer",
-    "Light and dark appearance": "Navigation and footer"
+    "Light and dark appearance": "Navigation and footer",
+    "CONTEXT": "Project pages",
+    "APPROACH": "Project pages",
+    "CONTRIBUTION": "Project pages",
+    "CURIOSITY, MADE HUMAN.": "Introduction",
+    "A LIFE IN RESEARCH": "Introduction",
+    "Grounded in curiosity.": "Introduction",
+    "Guided by evidence.": "Introduction"
   }
 }

@@ -23,9 +23,6 @@ export function Contact() {
       <div className="container">
         <div className="contact-top">
           <span className="section-label light">
-            <span>
-              <Copy text={"07 /"} />
-            </span>{" "}
             <Copy text={"LET’S CONNECT"} />
           </span>
           <span className="contact-location">

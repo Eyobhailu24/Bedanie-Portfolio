@@ -31,14 +31,13 @@ export function ProjectGrid() {
   return (
     <div>
       <div className="project-toolbar">
-        <div className="project-filters" aria-label={t(t("Filter projects"))}>
+        <div className="project-filters" aria-label={t("Filter projects")}>
           <button
             onClick={() => setFilter("")}
             aria-pressed={!filter}
             className={!filter ? "selected" : ""}
           >
             {t("All work")}
-            <span>{String(projects.length).padStart(2, "0")}</span>
           </button>
           {categories.map((item) => (
             <button
@@ -52,7 +51,7 @@ export function ProjectGrid() {
           ))}
         </div>
         <span className="project-count" aria-live="polite">
-          {String(filtered.length).padStart(2, "0")} {t("selected projects")}
+          {filtered.length} {t("selected projects")}
         </span>
       </div>
       <motion.div layout={!reduced} className="project-grid">
@@ -77,9 +76,6 @@ export function ProjectGrid() {
                       </span>
                       <span className="project-category-pill">
                         {project.category}
-                      </span>
-                      <span className="project-watermark" aria-hidden="true">
-                        {project.number}
                       </span>
                     </div>
                     <p className="project-subtitle">{project.subtitle}</p>

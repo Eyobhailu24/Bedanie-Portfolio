@@ -15,7 +15,7 @@ import {
   Presentation,
   GraduationCap,
 } from "lucide-react";
-import { ResearchScene } from "@/components/research-scene";
+import { HeroPortrait } from "@/components/hero-portrait";
 import { ResearchProcess } from "@/components/research-process";
 import { Reveal } from "@/components/motion";
 import { ProjectGrid } from "@/components/project-grid";
@@ -34,19 +34,14 @@ const expertiseIcons = [
 ];
 
 function SectionLabel({
-  number,
   children,
   light = false,
 }: {
-  number: string;
   children: React.ReactNode;
   light?: boolean;
 }) {
   return (
     <div className={"section-label" + (light ? " light" : "")}>
-      <span>
-        {number} <Copy text={"/"} />
-      </span>
       {children}
     </div>
   );
@@ -65,7 +60,7 @@ export default function PortfolioHome() {
               <Copy text={"RESEARCH WITH PURPOSE"} />
             </div>
             <p className="hero-name">
-              {profile.name},
+              {profile.name},{" "}
               <span>
                 <Copy text={"PhD"} />
               </span>
@@ -123,7 +118,7 @@ export default function PortfolioHome() {
             </a>
           </div>
           <div className="hero-art">
-            <ResearchScene />
+            <HeroPortrait />
           </div>
         </div>
         <div className="container hero-bottom">
@@ -173,7 +168,7 @@ export default function PortfolioHome() {
       <section id="about" className="section about-section">
         <div className="container">
           <Reveal>
-            <SectionLabel number="01">
+            <SectionLabel>
               <Copy text={"THE PERSON BEHIND THE DATA"} />
             </SectionLabel>
           </Reveal>
@@ -265,7 +260,7 @@ export default function PortfolioHome() {
       <section id="work" className="section work-section">
         <div className="container">
           <Reveal>
-            <SectionLabel number="02">
+            <SectionLabel>
               <Copy text={"SELECTED WORK"} />
             </SectionLabel>
             <div className="section-heading-row">
@@ -293,7 +288,7 @@ export default function PortfolioHome() {
       <section id="expertise" className="section expertise-section">
         <div className="container">
           <Reveal>
-            <SectionLabel number="03" light>
+            <SectionLabel light>
               <Copy text={"THE TOOLKIT"} />
             </SectionLabel>
             <div className="section-heading-row">
@@ -318,13 +313,12 @@ export default function PortfolioHome() {
               const Icon = expertiseIcons[i % expertiseIcons.length];
               return (
                 <Reveal
-                  key={item.number}
+                  key={i}
                   delay={(i % 3) * 0.06}
                   className="expertise-card"
                 >
                   <div className="expertise-card-top">
                     <Icon size={28} strokeWidth={1.15} />
-                    <span>{item.number}</span>
                   </div>
                   <h3>{item.title}</h3>
                   <p>{item.description}</p>
@@ -377,7 +371,7 @@ export default function PortfolioHome() {
       <section id="experience" className="section experience-section">
         <div className="container">
           <Reveal>
-            <SectionLabel number="04">
+            <SectionLabel>
               <Copy text={"THE JOURNEY"} />
             </SectionLabel>
             <div className="section-heading-row">
@@ -405,7 +399,7 @@ export default function PortfolioHome() {
       <section id="research" className="section research-section">
         <div className="container">
           <Reveal>
-            <SectionLabel number="05">
+            <SectionLabel>
               <Copy text={"IDEAS IN PRACTICE"} />
             </SectionLabel>
             <div className="section-heading-row">
@@ -434,7 +428,7 @@ export default function PortfolioHome() {
         <div className="container">
           <div className="education-grid">
             <Reveal>
-              <SectionLabel number="06">
+              <SectionLabel>
                 <Copy text={"A FOUNDATION FOR EXPLORATION"} />
               </SectionLabel>
               <h2>

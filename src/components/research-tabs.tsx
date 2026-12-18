@@ -24,14 +24,10 @@ export function ResearchTabs() {
       </TabsList>
       <TabsContent value="research" className="research-tab-content">
         <div className="research-grid">
-          {research.map((item, i) => (
+          {research.map((item) => (
             <article className="research-card" key={item.title}>
               <div className="research-card-top">
                 <span className="eyebrow">{item.type}</span>
-                <span className="research-index">
-                  <Copy text={"0"} />
-                  {i + 1}
-                </span>
               </div>
               <h3>{item.title}</h3>
               <p>{item.description}</p>

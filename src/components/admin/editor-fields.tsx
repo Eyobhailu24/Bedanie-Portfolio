@@ -92,7 +92,6 @@ export const collections = {
       ["context", "Project context", "long"],
       ["approach", "Approach and methods", "list"],
       ["contribution", "Your contribution", "long"],
-      ["number", "Display number"],
       ["slug", "Project page name"],
     ],
     template: {
@@ -146,7 +145,6 @@ export const collections = {
       ["description", "Description", "long"],
       ["skills", "Skills and tools", "list"],
       ["additional", "Additional information", "long"],
-      ["number", "Display number"],
     ],
     template: {
       title: "New specialty",

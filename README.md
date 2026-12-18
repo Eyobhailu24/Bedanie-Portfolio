@@ -85,6 +85,14 @@ Screenshots and traces are stored in ignored `artifacts/` and `test-results/` fo
 - `src/app/globals.css`: portfolio design.
 - `src/app/admin/admin.css`: editor design.
 
+## Portrait asset
+
+The hero uses public/images/bedanie-portrait-slate.png, a transparent PNG derived from public/images/bedanie-portrait.png and the supplied public/images/front.jpg. Both earlier assets are preserved. Next.js serves responsive optimized versions; a restrained CSS halo and fine outline adapt to both themes.
+
+The current portrait was edited with the built-in image tool in identity-preserve mode. Prompt: Change only the checked shirt to a solid muted slate-blue collared shirt (approximately #38546b) with natural matte cotton texture, folds, buttons, and the same fit. Gently reduce exposure and highlights by about 10 percent. Preserve the exact identity, facial features, expression, hair, beard, pose, shoulder crop, square composition, natural skin tones, and photographic realism. Preserve true alpha transparency with natural hair edges. Add no background, props, jacket, tie, outline, glow, or shadow.
+
+Hero captions are editable in Admin > Page wording > Hero. The portrait's alt text follows the editable profile name.
+
 ## Content notes
 
 The portfolio is based on the supplied resume. LinkedIn could not be read directly; the profile link is included. Project stories describe documented methods and contributions without invented performance figures. Publication summaries do not invent bibliographic details.

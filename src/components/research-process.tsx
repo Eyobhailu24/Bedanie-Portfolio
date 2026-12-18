@@ -110,10 +110,7 @@ export function ResearchProcess() {
                   setActive(i);
                 }}
               >
-                <span>
-                  <Copy text={"0"} />
-                  {i + 1}
-                </span>
+                <span className="process-step-dot" aria-hidden="true" />
                 <div>
                   <strong>{step.title}</strong>
                   <p>{step.text}</p>
@@ -127,10 +124,7 @@ export function ResearchProcess() {
             <span>
               <Copy text={"THE SHAPE OF UNDERSTANDING"} />
             </span>
-            <span>
-              <Copy text={"0"} />
-              {active + 1} <Copy text={"/ 03"} />
-            </span>
+            <span>{steps[active].title}</span>
           </div>
           <svg
             viewBox="0 0 520 390"

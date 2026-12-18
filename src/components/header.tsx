@@ -95,16 +95,12 @@ export function Header() {
                 <Copy text={"Research, experience, and ideas."} />
               </SheetDescription>
               <nav aria-label={t("Mobile navigation")}>
-                {[...links, ...content.mobileNavigation].map((link, i) => (
+                {[...links, ...content.mobileNavigation].map((link) => (
                   <Link
                     key={link.id}
                     href={"/#" + link.id}
                     onClick={() => setOpen(false)}
                   >
-                    <span>
-                      <Copy text={"0"} />
-                      {i + 1}
-                    </span>
                     {link.label}
                   </Link>
                 ))}

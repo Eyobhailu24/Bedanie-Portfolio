@@ -798,11 +798,6 @@ export function AdminEditor({ initial }: { initial: ContentSnapshot }) {
           {tab === "animations" && (
             <>
               <CollectionEditor
-                name="models"
-                content={draft}
-                onChange={collection}
-              />
-              <CollectionEditor
                 name="steps"
                 content={draft}
                 onChange={collection}
